@@ -22,3 +22,7 @@ fig. 1(b), see its header. plot_flr.py -> gamma_flr.png.
 Radial label of F: run_label.sh writes fowbar_T<T> (no FLR) and flrringbar_T<T> (ring FLR) with label 1
 (time average of s on the orbit, input ends "48 96 0 <flr> 16 1"), gamma in fowbar_scan.txt and
 flrringbar_scan.txt; both plots show them dashed.
+
+F0 at the guiding-centre position (label 2, relaxation term dropped as in Koenies 2018 sec. 4.4.1):
+run_position.sh writes fowpos_T<T> (no FLR) and flrringpos_T<T> (ring FLR), gamma in fowpos_scan.txt
+and flrringpos_scan.txt; solid diamonds in both plots.

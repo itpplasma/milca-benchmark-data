@@ -14,6 +14,8 @@ ax.fill_between(band[:, 0], band[:, 1], band[:, 2], color="0.85", lw=0,
 ax.plot(cas[:, 0], cas[:, 1], "k.", ms=6, label="CAS3D-K, zero orbit width (fig. 1a)")
 ax.plot(tz, gz / 1e3, "--", color="#1f5fa8", label="MILCA, zero orbit width")
 ax.plot(tf, gf / 1e3, "o-", color="#c0392b", label=r"MILCA, finite orbit width, $F(s_0)$")
+tp, gp = np.loadtxt("fowpos_scan.txt", unpack=True)
+ax.plot(tp, gp / 1e3, "D-", color="#6c3483", ms=5, label=r"MILCA, finite orbit width, $F_0(s)$ at the position")
 tb, gb = np.loadtxt("fowbar_scan.txt", unpack=True)
 ax.plot(tb, gb / 1e3, "o--", color="#c0392b", mfc="none", label=r"MILCA, finite orbit width, $F(\bar s)$")
 ax.set_xlabel(r"fast-ion temperature $T_f$ [keV]")
