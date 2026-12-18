@@ -26,3 +26,9 @@ flrringbar_scan.txt; both plots show them dashed.
 F0 at the guiding-centre position (label 2, relaxation term dropped as in Koenies 2018 sec. 4.4.1):
 run_position.sh writes fowpos_T<T> (no FLR) and flrringpos_T<T> (ring FLR), gamma in fowpos_scan.txt
 and flrringpos_scan.txt; solid diamonds in both plots.
+
+Full ideal-MHD TAE: full_mhd_tae.tab from MILCA ideal_alfven_vmec (wout_itpa201.nc, 120 cubic elements,
+m = 5..16, gamma = 5/3, 63.863 kHz) as phi_m(s) on Boozer angles; run_fullmode.sh -> fowposfull_T<T>,
+flrringposfull_T<T> (F0 at the position, no FLR and ring FLR), gamma in *_scan.txt.
+ALFVEX 2.1.0 (PyPI) comparison: alfvex_zow_compare.py writes alfvex_tae.tab (ALFVEX's reduced eigenmode,
+65.683 kHz) and prints its passing-orbit drive; tae_drive on that table reproduces MILCA's own mode to 6e-4.
