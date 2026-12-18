@@ -1,0 +1,28 @@
+ -------------------------
+ check_magfie: s         =   0.50000000000000000     
+ check_magfie: R0        =    171.47335300000000     
+ check_magfie: a         =    49.409999999999997     
+ check_magfie: eps       =   0.19968274523829868     
+ check_magfie: A         =    5.0079439703546420     
+ check_magfie: psi_pr    =   -35893832.343651734     
+ check_magfie: B0        =    19219.286000000167     
+ check_magfie: Bthcov    =   -121761.45440000000     
+ check_magfie: Bphcov    =   -2928006.4199999999     
+ check_magfie: dBthcovds =   -111530.10576447967     
+ check_magfie: dBphcovds =   -6207.5979821806786     
+ check_magfie: q         =    2.1279235411196127     
+ check_magfie: iota      =   0.46994169699999999     
+ check_magfie: dVds      =    12228902.031087127     
+ check_magfie: M_t       =    3.6202998233000001E-002
+ check_magfie: Om_tE     =    8269.9625396039028     
+ check_magfie: Om_tBref  =    4460.3119130564901     
+ check_magfie: vth       =    39170186.864734881     
+ check_magfie: T [eV]    =    1600.9770517999998     
+ check_magfie: m0        =   -1.0000000000000000     
+ check_magfie: n0        =   -2.0000000000000000     
+ check_magfie: Dp        =    17265.900685177607     
+ check_magfie: Drp/Dp    =   -240.87403754815935     
+ check_magfie: etatp     =    4.3912685818792086E-005
+ check_magfie: etadt     =    6.8177028750737828E-005
+ -------------------------
+ check_magfie: pertfile  =  T

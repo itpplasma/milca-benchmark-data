@@ -1,0 +1,11 @@
+NEO-RT golden-record case (itpplasma/NEO-RT, MIT, d271dc8aadd8de1b22da518c748c972a44580948,
+test/golden_record/input): in_file, in_file_pert, plasma.in, profile.in; driftorbit.in is
+input/template.in with s = 0.5 and comptorque = .true.
+
+NEO-RT:  NEORT_RESONANCE_LEDGER=$PWD/ledger.txt neo_rt.x driftorbit      (vsteps 512)
+         vs8192/: same inputs, vsteps = 8192 (copy in_file, in_file_pert, plasma.in, profile.in)
+         neo_rt_profile_probe.x in_file 9 plasma.in profile.in 1.0 1.0 points.txt probe.csv
+MILCA:   python3 ../scripts/unique_pert.py in_file_pert in_file_pert_unique
+         orbit_spectrum milca_torque.in > milca_torque.out    (species and profiles from probe.csv)
+Compare: MILCA_BUILD=... python3 ../scripts/ledger_orbits.py . 2 400 > out/ledger_orbits.txt
+         python3 ../scripts/torque_compare.py .

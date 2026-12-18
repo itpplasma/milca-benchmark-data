@@ -1,0 +1,4 @@
+Knyazev et al., J. Plasma Phys. (2026), arXiv:2603.03118, Zenodo doi:10.5281/zenodo.21299908 (CC-BY-4.0):
+Knyazev_JPP2026/simulations_fig4_fig5/QA/all_inputs/boozmn_betaQA.nc. STELLGAP continuum, AE3D band and harmonics from
+ALFVEX (uwplasma/ALFVEX cb7f1dabe7) tests/data/knyazev_qa.npz, reduced from the same archive. .bc by libneo booz_xform_to_bc.
+stellgap_archive.npz = that fixture's sg_s, sg_khz.

@@ -1,0 +1,25 @@
+NEO-2-QL on the NEO-RT golden-record surface s = 0.5 (in_file, in_file_pert_unique of
+../neort_golden), one deuterium species, collision_model = pitch_angle, Om_tE in rad/s.
+NEO-2: itpplasma/NEO-2 34b3da07fee4e7815fd97066d2f5fb501a514c8f, build/NEO-2-QL/neo_2_ql.x.
+
+Decks: neo2.in.template with KAPPA = conl_over_mfp_vec = -kappa[1/cm] (kappa[1/m] = 100 x),
+ETAT = eta_part_trapped, ETAP = eta_part. Directory names k<kappa[1/m]>, _w2 = 2 Om_tE,
+_lag<L> = lag, _fine = eta 70/90. cluster/: sCluster runs e<ETAT>_k<kappa>_w<1|2>[_lag<L>]
+(lag 6 unless named), ~/runs/neo2-golden-20261217 on sCluster.
+
+Torque: dT/ds [N m] = TphiNA_tot [erg/cm^3] x 0.1 x dV/ds, dV/ds = 12.228902031087127 m^3.
+
+_only_drift / _only_f01: scratch build with scratch_sources.patch (never pushed),
+NEO2_QL_SOURCES_ONLY = drift keeps the perturbed-drift correction of geodcu_forw and drops
+add_f01_source, f01 the reverse. Both sources enter the right-hand side linearly, so
+T_none = T_drift + T_f01 - T_full.
+
+Result: the torque is not converged in lag at lag = 6 (17 % at kappa = 1e-2). For lag >= 12
+it agrees with dk_ntv with both sources (../dk_ntv_limit) to 0.3-5 %.
+
+lag scan, kappa = 1e-3, eta 70/90 (cluster/e70_k1e-03_w<1|2>[_lag<L>]), dT/ds [N m]:
+  lag     6        9        12       16       20       24
+  w1   -0.2044  -0.2745  -0.2336  -0.2325  -0.2290   segfault (exit 139, peak 99 GiB)
+  w2   -0.5990  -0.5900  -0.5962  -0.6435  -0.6613   segfault
+dk_ntv with both sources: w1 -0.2444, w2 -0.6421; NEO-RT/orbit_spectrum collisionless:
+w1 -0.2149, w2 -0.5940. Every NEO-2 solve reports converged; the scatter is the energy basis.

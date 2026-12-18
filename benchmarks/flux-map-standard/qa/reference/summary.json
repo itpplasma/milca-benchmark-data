@@ -1,0 +1,35 @@
+{
+ "deck": "input.qa-iota",
+ "vmecpp": "0.9.3",
+ "ns": [
+  16,
+  51,
+  101,
+  201,
+  301
+ ],
+ "ftol": 1e-14,
+ "threads": 8,
+ "mpol_ntor_override": [
+  24,
+  16
+ ],
+ "time_iota_s": null,
+ "mpol": 24,
+ "ntor": 16,
+ "ns_final": 301,
+ "fsq_iota": [
+  9.97972562457491e-15,
+  4.6769490364924725e-15,
+  3.348438969388796e-15
+ ],
+ "iota_axis": 0.4230723874237732,
+ "iota_edge": 0.41574911213450993,
+ "pressure_axis_Pa": 0.0,
+ "lasym": false,
+ "energy_T2m3": 0.2817936354433248,
+ "wb_times_4pi2": 0.2817936354402387,
+ "volume": 0.5647123630248444,
+ "phiedge": 0.08385727554000036,
+ "nfp": 2
+}

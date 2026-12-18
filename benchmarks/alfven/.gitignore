@@ -1,0 +1,17 @@
+# Regenerable: VMEC++, booz_xform, the .bc conversion, STELLGAP work files, run inputs.
+*.nc
+*.bc
+*/stellgap/*
+!*/stellgap/stellgap_continuum.npz
+!*/stellgap/fourier.dat
+!*/stellgap/plasma.dat
+*/out/*
+!*/out/continuum.png
+!*/out/summary.json
+*/global/*
+!*/global/itpa_tae.png
+!*/global/summary.json
+*/stellgap_opengrid/*
+!*/stellgap_opengrid/stellgap_continuum.npz
+!*/out/band.png
+!*/global/w7x_gap_modes.png

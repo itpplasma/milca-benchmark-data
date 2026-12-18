@@ -1,0 +1,35 @@
+&multi_spec
+ lsw_multispecies=.true., num_spec=1, species_tag_vec=1,
+ isw_multispecies_init=0, isw_coul_log=0, conl_over_mfp_vec=-1d-4,
+ z_vec=1, m_vec=3.3436d-24, n_vec=2.1547126976d13, t_vec=2.5650480239641678e-09,
+ dn_vec_ov_ds=-2.2027601585661648d13, dt_vec_ov_ds=-1.89448842335976e-09,
+ isw_calc_er=2, isw_calc_magdrift=1, species_tag_vphi=1,
+/
+&settings
+ nstep=200, nperiod=100, ndim0=14, mag_magfield=1, eta_part_trapped=35,
+ magnetic_device=0, mag_coordinates=1, boozer_s=0.5,
+ boozer_theta_beg=3.141592653589793d0, boozer_phi_beg=-3.1415926d0,
+ mag_close_fieldline=2, mag_symmetric=.false., omp_num_threads=8,
+ sparse_solve_method=3, epserr_iter=1d-5, niter=100, n_arnoldi=500,
+/
+&collision
+ collision_model='pitch_angle', lag=12, leg=3, legmax=5,
+ isw_axisymm=1, isw_momentum=0, collop_base_prj=11, collop_base_exp=11, collop_bspline_order=3, collop_bspline_dist=1.0, collop_bspline_taylor=.true., phi_x_max=4.0, v_min_resolution=0.1, v_max_resolution=3.0,
+ isw_relativistic=0, lsw_read_precom=.false., lsw_write_precom=.false.,
+/
+&binsplit
+ bin_split_mode=1, eta_part=45, bsfunc_local_err=3d-2, bsfunc_total_err=0.1,
+ phi_split_mode=2, phi_place_mode=2, phi_split_min=3, hphi_mult=1, max_solver_try=10,
+ split_inflection_points=.true., mag_ripple_contribution=2, mag_local_sigma=1,
+ bsfunc_modelfunc=3, bsfunc_local_solver=3, bsfunc_max_index=300, bsfunc_min_distance=1d-4,
+ sigma_shield_factor=3.0, boundary_dist_limit_factor=1d-2, eta_s_lim=1.58d-7,
+/
+&propagator
+ prop_reconstruct=0, prop_write=0,
+/
+&plotting
+/
+&ntv_input
+ isw_ntv_mode=1, isw_qflux_NA=1, isw_ripple_solver=3, isw_mag_shear=1,
+ in_file_pert='in_file_pert_unique', Om_tE=8269.9625396039028d0,
+/

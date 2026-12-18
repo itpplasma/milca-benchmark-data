@@ -1,0 +1,6 @@
+dk_ntv (MILCA ntv_profile, hp kernel) on the NEO-RT golden-record surface s = 0.5.
+Inputs: ../neort_golden/in_file, in_file_pert_unique, n = -2 in the file chart, Omega_tE
+8269.96 rad/s (NEO-2 convention, _w2 and _w0.5 scaled), kappa [1/m] in the file name.
+Line 3 ends with sources (0|1). dT/ds [N m] = column 7 x dV/ds, dV/ds = 12.228902031087127 m^3.
+_only_dpar / _only_dlf10 and _dpar_lnb<c>: a scratch build switching one source (never
+committed). Collisionless reference: ../neort_golden (NEO-RT and orbit_spectrum, -0.2149).

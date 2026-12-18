@@ -1,0 +1,24 @@
+wall s    5164.18
+	Command being timed: "env OMP_NUM_THREADS=10 /mnt/storage/wt/MILCA/a1-continuum-20261216/build/ntv_profile k1e-05_adapt.in"
+	User time (seconds): 19158.44
+	System time (seconds): 258.06
+	Percent of CPU this job got: 375%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26:04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10659776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 609934
+	Minor (reclaiming a frame) page faults: 11188394
+	Voluntary context switches: 1304
+	Involuntary context switches: 1783840
+	Swaps: 0
+	File system inputs: 4858176
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,6 @@
+&plasma_input
+ ion_to_proton_mass = 2.0, ion_density_0 = 1.0e+19,
+ ion_profile = 2, jdqz_data = T, egnout_form = "asci",
+ nion = 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0,
+ aion = 0.0, bion = 1.0, cion = 1.0,
+/

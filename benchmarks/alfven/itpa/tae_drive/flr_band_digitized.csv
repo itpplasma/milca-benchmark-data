@@ -1,0 +1,19 @@
+# Grey +-20 % band around the mean of the FLR codes, Koenies et al., Nucl. Fusion 58, 126027 (2018),
+# fig. 1(b), digitized from the 600 dpi render as the longest grey run per column (axis calibration
+# from the tick marks). Kept where the band's upper/lower ratio is the expected 1.5, between 225 and
+# 600 keV where it ends; at 300 and 400 keV markers cover an edge.
+# T_f [keV], lower, upper [1e3 1/s]
+225,14.77,22.18
+250,15.73,23.62
+275,16.68,25.07
+325,18.01,27.05
+350,18.45,27.70
+375,18.85,28.31
+425,19.03,28.58
+450,18.85,28.28
+475,18.61,27.96
+500,18.40,27.63
+525,18.45,27.68
+550,18.47,27.72
+575,18.52,27.79
+600,18.57,27.86

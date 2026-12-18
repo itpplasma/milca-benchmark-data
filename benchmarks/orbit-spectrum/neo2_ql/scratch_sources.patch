@@ -1,0 +1,37 @@
+diff --git a/NEO-2-QL/ripple_solver_ArnoldiOrder2_test.f90 b/NEO-2-QL/ripple_solver_ArnoldiOrder2_test.f90
+index a43af29a..24574536 100644
+--- a/NEO-2-QL/ripple_solver_ArnoldiOrder2_test.f90
++++ b/NEO-2-QL/ripple_solver_ArnoldiOrder2_test.f90
+@@ -281,6 +281,7 @@ subroutine ripple_solver_ArnoldiO2( &
+     logical :: colltest = .FALSE.
+     logical :: ttmptest = .FALSE.
+     logical :: nobounceaver = .TRUE.
++    character(16) :: scratch_only = ''
+ 
+ ! DEBUGGING
+     integer :: i_ctr = 0, uw, uw_new
+@@ -3047,6 +3048,7 @@ subroutine ripple_solver_ArnoldiO2( &
+     !dbnoverb0_dtheta=dbnoverb0_dtheta*EXP(imun*m_phi*phi_mfl)
+   !! End Modifications by Andreas F. Martitsch (13.06.2014)
+     denomjac = aiota*bcovar_theta_hat + bcovar_phi_hat
++    call get_environment_variable('NEO2_QL_SOURCES_ONLY', scratch_only)
+ 
+     geodcu_back = scalefac_kG*imun*m_phi*bnoverb0*bhat_mfl
+     geodcu_forw = geodcu_back
+@@ -3067,6 +3069,7 @@ subroutine ripple_solver_ArnoldiO2( &
+         !geodcu_forw=geodcu_forw-scalefac_kG*(bcovar_phi_hat/denomjac)&
+         !           *(dbnoverb0_dphi_mfl-bnoverb0*dlogbdphi_mfl*aiota)*bhat_mfl
+         ! incorrect factor aiota removed from last term
++        if (scratch_only /= 'f01') &
+         geodcu_forw = geodcu_forw - scalefac_kG*(bcovar_phi_hat/denomjac) &
+                       *(dbnoverb0_dphi_mfl - bnoverb0*dlogbdphi_mfl)*bhat_mfl
+     !! End Modifications by Andreas F. Martitsch (28.08.2014)
+@@ -3094,7 +3097,7 @@ subroutine ripple_solver_ArnoldiO2( &
+             ttmpfact = dbnoverb0_dphi_mfl
+         !! End Modifications by Andreas F. Martitsch (13.06.2014)
+ 
+-            call add_f01_source
++            if (scratch_only /= 'drift') call add_f01_source
+ 
+             deallocate (ttmpfact)
+         end if

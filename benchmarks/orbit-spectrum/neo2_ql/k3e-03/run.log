@@ -1,0 +1,731 @@
+ isw_coul_log       :            0
+ num_spec           :            1
+ species_tag        :            1
+ conl_over_mfp_spec :   -3.0000000000000001E-005
+ z_spec             :    1.0000000000000000     
+ m_spec             :    3.3435999999999997E-024
+ T_spec             :    2.5650480239641678E-009
+ n_spec             :    21547126976000.000     
+MPI-Provider on process number   0 on node mailuefter initialized!
+ 
+ --------- MyMPILib Git Revision --------
+ 34b3da07fee4e7815fd97066d2f5fb501a514c8f
+ ----------------------------------------
+ 
+ ################################### MyMPILib Git Additional Information ##################################
+ WARNING, THERE ARE UNCOMMITTED CHANGES. Run may not be reproduceable: NEO-2-QL/ripple_solver_ArnoldiOrder2_test.f90 TEST/CMakeLists.txt 
+ ##########################################################################################################
+ 
+ 
+ ---------- NEO-2 Git Revision ----------
+ 34b3da07fee4e7815fd97066d2f5fb501a514c8f
+ Freitag 2026-12-11 16:40:14
+ ----------------------------------------
+ 
+ #################################### NEO-2 Git Additional Information ####################################
+ WARNING, THERE ARE UNCOMMITTED CHANGES. Run may not be reproduceable. Changed Files to Git Revision:
+ NEO-2-QL/ripple_solver_ArnoldiOrder2_test.f90 | 56 ++++++++++++++++++++------- 
+ TEST/CMakeLists.txt                           | 17 ++++++++ 
+ 2 files changed, 59 insertions(+), 14 deletions(-) 
+ ##########################################################################################################
+ 
+ Multispecies mode.
+ Using B-Splines as collision operator projection base.
+ Using B-Splines as collision operator expansion base.
+ Initializing Legendre coefficients...
+ Knots:    0.0000000000000000       0.80000000000000004        1.6000000000000001        2.4000000000000004        3.2000000000000002        4.0000000000000000     
+ Multispecies test mode.
+ For testing make eta-grid species independent.
+ Computing phi transformation matrix...
+ Computing sources...
+ Computing weighting coefficients...
+ Computing x1mm and x2mm ...
+ Computing collision operator for a-b with gamma_ab = 0.100000E+01
+ Computing Lorentz part...
+ Computing energy scattering part...
+ Computing momentum conservation part...
+ magnetics: device created:            1
+ Flux surface:   0.50000000000000000     
+ before neo_filenames
+ after  neo_filenames
+ before neo_read
+ after  neo_read
+ before neo_prep_b00
+ after  neo_prep_b00
+ before neo_prep
+ after  neo_prep
+ before neo_init_spline
+ after  neo_init_spline
+ theta_start,theta_end,phi_start,phi_end
+   0.0000000000000000        6.2831853071795862        0.0000000000000000        6.2831853071795862     
+ Initialize Surface, k_es =            1
+ Do Fourier
+ Do 2-D spline of bmod
+ Do 2-D spline of bb_s
+ Do 2-D spline of bb_tb
+ Do 2-D spline of bb_pb
+ Do 2-D spline of sqrg11
+ Prep of currents:   0.50000000000000000     
+ magnetics: surface added:            1  parent:            1
+ magnetics: fieldline added:            1  parent:            1
+ magnetics: fieldperiod added, tag:            1  parent:            1
+ magnetics: fieldperiod added, tag:            2  parent:            1
+ -------------------------------------------------
+  Final Joining Point Found!
+   period:                             2
+   aiota:                     0.46994169700000410     
+   theta_start, theta_end:     3.1415926535897931        3.1415926535900507       (   9.4247779607696316       -3.1415926535895293      )
+   average_bhat:             0.99999999999348776       points:          400
+   average_bhat2:             1.0202952921533759     
+   average_one_over_bhat:     1.0218094095497576     
+   surface_boozer_B00:       0.99999999999348432     
+   travis_convfac:            1.0218094095497539     
+ magnetics: fieldpropagator added:            1  parent:            1
+ magnetics: fieldripple added:            1  parent:            1
+ magnetics: fieldpropagator added:            2  parent:            1
+ magnetics: fieldpropagator added:            3  parent:            1
+ magnetics: fieldripple added:            2  parent:            3
+ magnetics: fieldpropagator added:            4  parent:            1
+ magnetics: fieldripple added:            3  parent:            4
+ magnetics: fieldpropagator added:            5  parent:            2
+ magnetics: fieldpropagator added:            6  parent:            2
+ magnetics: fieldripple added:            4  parent:            6
+ magnetics: fieldpropagator added:            7  parent:            2
+ magnetics: fieldripple added:            5  parent:            7
+ magnetics: fieldpropagator added:            8  parent:            2
+ magnetics: fieldripple added:            6  parent:            8
+ magnetics: fieldpropagator added:            9  parent:            2
+   Absolute Maximum:           1.1848755824504833       Prop-Tag            8
+   Absolute Minimum:          0.76317680853876291       Prop-Tag            5
+   Periods:                            1           2
+   Propagators:                        2           8
+   Propagators-Extra:                  1           9
+   Ripples:                            1           6
+ -------------------------------------------------
+ after all ripples pre: shielding / not shielding    0.0000000000000000       /    12.000000000000000     
+flint.f90 697> (d_p,d_t)=(  0.00000000E+00,  0.00000000E+00)
+flint.f90 725> (eta_part_1,eta_part_2)=( 10, 35)
+ flint.f90 741>  before print xhlp_1 for eta_alpha_p .GE. 0.0_dp:
+   0.0000000000000000       0.84397046813291943      -0.84397046813291943     
+  0.31708385976949349       0.84397046813291943      -0.52688660836342593     
+  0.53511921161910458       0.84397046813291943      -0.30885125651381484     
+  0.67726025220542940       0.84397046813291943      -0.16671021592749002     
+  0.76357395196418387       0.84397046813291943       -8.0396516168735555E-002
+  0.81104005511020538       0.84397046813291943       -3.2930413022714045E-002
+  0.83355107963745134       0.84397046813291943       -1.0419388495468085E-002
+  0.84191231731899974       0.84397046813291943       -2.0581508139196902E-003
+  0.84384183370704946       0.84397046813291943       -1.2863442586996676E-004
+  0.84397046813291943       0.84397046813291943        0.0000000000000000     
+ flint.f90 745>  after print xhlp_1 for eta_alpha_p .GE. 0.0_dp:
+ proptag_first            2
+ proptag_start            2
+ proptag_end              8
+ proptag_last             8
+ Setting up propagators
+ -----------------------------------------------------------
+  fieldpropagator with tag            2  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    10.104929287916255     
+   phi_min        :    3.7448325338706105     
+   b_l            :    1.1845999923692703     
+   b_r            :    1.1848755824504811     
+   b_min          :   0.76317680853876302     
+   i_min          :           42
+   has_min        :            1
+   child          :            1
+   child_tag      :            1
+   sister (f,a,l) :            2           4           4
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            1  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    30.283752220910404     
+   theta_b        :    3.1415926535897931     
+   childs (f,a,l) :            2           4           4
+   childs (e)     :            1
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    3.7448325338706105        10.104929287916255        17.114970462234773        23.475067216280415     
+   bhat_ext       :   0.76317680853876302        1.1848755824504811       0.76317680853876291        1.1848755824504811     
+   dbp_ext        :    1.9844403897906204E-012   8.0740969465864509E-014   1.9857726574201706E-012   8.0352391407245705E-014
+   d2bp_ext       :   0.10776380977534661       -3.6212260058134937E-002  0.10776380977530908       -3.6212260058131829E-002
+   minmax         :            0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            3  and parent            1
+   phi_l          :    10.104929287916255     
+   phi_r          :    23.475067216280415     
+   phi_min        :    17.114970462234773     
+   b_l            :    1.1848755824504811     
+   b_r            :    1.1848755824504811     
+   b_min          :   0.76317680853876291     
+   i_min          :           42
+   has_min        :            1
+   child          :            2
+   child_tag      :            2
+   sister (f,a,l) :            2           4           4
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            1  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    30.283752220910404     
+   theta_b        :    3.1415926535897931     
+   childs (f,a,l) :            2           4           4
+   childs (e)     :            1
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    3.7448325338706105        10.104929287916255        17.114970462234773        23.475067216280415     
+   bhat_ext       :   0.76317680853876302        1.1848755824504811       0.76317680853876291        1.1848755824504811     
+   dbp_ext        :    1.9844403897906204E-012   8.0740969465864509E-014   1.9857726574201706E-012   8.0352391407245705E-014
+   d2bp_ext       :   0.10776380977534661       -3.6212260058134937E-002  0.10776380977530908       -3.6212260058131829E-002
+   minmax         :            0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            4  and parent            1
+   phi_l          :    23.475067216280415     
+   phi_r          :    30.283752220910404     
+   phi_min        :    30.283752220910404     
+   b_l            :    1.1848755824504811     
+   b_r            :   0.76534123423349698     
+   b_min          :   0.76534123423349698     
+   i_min          :           40
+   has_min        :            0
+   child          :            3
+   child_tag      :            3
+   sister (f,a,l) :            2           4           4
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          40
+   mdata          : associated
+    allocated     :            0          40
+ -----------------------------------------------------------
+  fieldperiod with tag            1  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    30.283752220910404     
+   theta_b        :    3.1415926535897931     
+   childs (f,a,l) :            2           4           4
+   childs (e)     :            1
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    3.7448325338706105        10.104929287916255        17.114970462234773        23.475067216280415     
+   bhat_ext       :   0.76317680853876302        1.1848755824504811       0.76317680853876291        1.1848755824504811     
+   dbp_ext        :    1.9844403897906204E-012   8.0740969465864509E-014   1.9857726574201706E-012   8.0352391407245705E-014
+   d2bp_ext       :   0.10776380977534661       -3.6212260058134937E-002  0.10776380977530908       -3.6212260058131829E-002
+   minmax         :            0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            5  and parent            2
+   phi_l          :    30.283752220910404     
+   phi_r          :    36.845205144644687     
+   phi_min        :    30.485108390598931     
+   b_l            :   0.76534123423349698     
+   b_r            :    1.1848755824504815     
+   b_min          :   0.76317680853876291     
+   i_min          :            4
+   has_min        :            1
+   child          :            3
+   child_tag      :            3
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          42
+   mdata          : associated
+    allocated     :            0          42
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            6  and parent            2
+   phi_l          :    36.845205144644687     
+   phi_r          :    50.215343073009130     
+   phi_min        :    43.855246318963346     
+   b_l            :    1.1848755824504815     
+   b_r            :    1.1848755824504824     
+   b_min          :   0.76317680853876380     
+   i_min          :           42
+   has_min        :            1
+   child          :            4
+   child_tag      :            4
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            7  and parent            2
+   phi_l          :    50.215343073009130     
+   phi_r          :    63.585481001373573     
+   phi_min        :    57.225384247327789     
+   b_l            :    1.1848755824504824     
+   b_r            :    1.1848755824504833     
+   b_min          :   0.76317680853876479     
+   i_min          :           42
+   has_min        :            1
+   child          :            5
+   child_tag      :            5
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            8  and parent            2
+   phi_l          :    63.585481001373573     
+   phi_r          :    63.709097041821472     
+   phi_min        :    63.709097041821472     
+   b_l            :    1.1848755824504833     
+   b_r            :    1.1845999923692703     
+   b_min          :    1.1845999923692703     
+   i_min          :            4
+   has_min        :            0
+   child          :            6
+   child_tag      :            6
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0           4
+   mdata          : associated
+    allocated     :            0           4
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ Setting up propagators - End
+ --------------------------------------------
+ Setting up propagators for boundary check
+ Setting up propagators for boundary check - End
+ Fixing the boundary problem
+  ripple            1  propagator            2  right - not fixed
+ fieldripple%eta(eb_ind_right),new_eta  0.84397046813291943       0.84396918178866076        1.2863442586996677E-006
+  ripple            2  propagator            3 -           3  left,right - fixed
+ fieldripple%eta(eb_ind_right),new_eta  0.84397046813291943       0.84396918178866076        1.2863442586996677E-006
+  ripple            3  propagator            4 -           5  left,right - fixed
+ fieldripple%eta(eb_ind_right),new_eta  0.84397046813291943       0.84396918178866076        1.2863442586996677E-006
+  ripple            4  propagator            6 -           6  left,right - fixed
+ fieldripple%eta(eb_ind_right),new_eta  0.84397046813291943       0.84396918178866076        1.2863442586996677E-006
+  ripple            5  propagator            7 -           7  left,right - fixed
+  ripple            6  propagator            8  left  - fixed
+  boundary_counter_fixed:                   5
+  boundary_counter_partly_fixed:            0
+  boundary_counter_not_fixed:               1
+ Fixing the boundary problem - End
+ --------------------------------------------
+ Fixing Magnetics in all Propagators
+ -----------------------------------------------------------
+  fieldpropagator with tag            2  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    10.104929287916255     
+   phi_min        :    3.7448325338706105     
+   b_l            :    1.1845999923692703     
+   b_r            :    1.1848755824504811     
+   b_min          :   0.76317680853876302     
+   i_min          :           42
+   has_min        :            1
+   child          :            1
+   child_tag      :            1
+   sister (f,a,l) :            2           4           4
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            1  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    30.283752220910404     
+   theta_b        :    3.1415926535897931     
+   childs (f,a,l) :            2           4           4
+   childs (e)     :            1
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    3.7448325338706105        10.104929287916255        17.114970462234773        23.475067216280415     
+   bhat_ext       :   0.76317680853876302        1.1848755824504811       0.76317680853876291        1.1848755824504811     
+   dbp_ext        :    1.9844403897906204E-012   8.0740969465864509E-014   1.9857726574201706E-012   8.0352391407245705E-014
+   d2bp_ext       :   0.10776380977534661       -3.6212260058134937E-002  0.10776380977530908       -3.6212260058131829E-002
+   minmax         :            0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            3  and parent            1
+   phi_l          :    10.104929287916255     
+   phi_r          :    23.475067216280415     
+   phi_min        :    17.114970462234773     
+   b_l            :    1.1848755824504811     
+   b_r            :    1.1848755824504811     
+   b_min          :   0.76317680853876291     
+   i_min          :           42
+   has_min        :            1
+   child          :            2
+   child_tag      :            2
+   sister (f,a,l) :            2           4           4
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            1  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    30.283752220910404     
+   theta_b        :    3.1415926535897931     
+   childs (f,a,l) :            2           4           4
+   childs (e)     :            1
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    3.7448325338706105        10.104929287916255        17.114970462234773        23.475067216280415     
+   bhat_ext       :   0.76317680853876302        1.1848755824504811       0.76317680853876291        1.1848755824504811     
+   dbp_ext        :    1.9844403897906204E-012   8.0740969465864509E-014   1.9857726574201706E-012   8.0352391407245705E-014
+   d2bp_ext       :   0.10776380977534661       -3.6212260058134937E-002  0.10776380977530908       -3.6212260058131829E-002
+   minmax         :            0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            4  and parent            1
+   phi_l          :    23.475067216280415     
+   phi_r          :    30.283752220910404     
+   phi_min        :    30.283752220910404     
+   b_l            :    1.1848755824504811     
+   b_r            :   0.76534123423349698     
+   b_min          :   0.76534123423349698     
+   i_min          :           40
+   has_min        :            0
+   child          :            3
+   child_tag      :            3
+   sister (f,a,l) :            2           4           4
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          40
+   mdata          : associated
+    allocated     :            0          40
+ -----------------------------------------------------------
+  fieldperiod with tag            1  and parent            1
+   phi_l          :   -3.1415926000000001     
+   phi_r          :    30.283752220910404     
+   theta_b        :    3.1415926535897931     
+   childs (f,a,l) :            2           4           4
+   childs (e)     :            1
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    3.7448325338706105        10.104929287916255        17.114970462234773        23.475067216280415     
+   bhat_ext       :   0.76317680853876302        1.1848755824504811       0.76317680853876291        1.1848755824504811     
+   dbp_ext        :    1.9844403897906204E-012   8.0740969465864509E-014   1.9857726574201706E-012   8.0352391407245705E-014
+   d2bp_ext       :   0.10776380977534661       -3.6212260058134937E-002  0.10776380977530908       -3.6212260058131829E-002
+   minmax         :            0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            5  and parent            2
+   phi_l          :    30.283752220910404     
+   phi_r          :    36.845205144644687     
+   phi_min        :    30.485108390598931     
+   b_l            :   0.76534123423349698     
+   b_r            :    1.1848755824504815     
+   b_min          :   0.76317680853876291     
+   i_min          :            4
+   has_min        :            1
+   child          :            3
+   child_tag      :            3
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          42
+   mdata          : associated
+    allocated     :            0          42
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            6  and parent            2
+   phi_l          :    36.845205144644687     
+   phi_r          :    50.215343073009130     
+   phi_min        :    43.855246318963346     
+   b_l            :    1.1848755824504815     
+   b_r            :    1.1848755824504824     
+   b_min          :   0.76317680853876380     
+   i_min          :           42
+   has_min        :            1
+   child          :            4
+   child_tag      :            4
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            7  and parent            2
+   phi_l          :    50.215343073009130     
+   phi_r          :    63.585481001373573     
+   phi_min        :    57.225384247327789     
+   b_l            :    1.1848755824504824     
+   b_r            :    1.1848755824504833     
+   b_min          :   0.76317680853876479     
+   i_min          :           42
+   has_min        :            1
+   child          :            5
+   child_tag      :            5
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0          80
+   mdata          : associated
+    allocated     :            0          80
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+  fieldpropagator with tag            8  and parent            2
+   phi_l          :    63.585481001373573     
+   phi_r          :    63.709097041821472     
+   phi_min        :    63.709097041821472     
+   b_l            :    1.1848755824504833     
+   b_r            :    1.1845999923692703     
+   b_min          :    1.1845999923692703     
+   i_min          :            4
+   has_min        :            0
+   child          :            6
+   child_tag      :            6
+   sister (f,a,l) :            5           9           8
+ -----------------------------------------------------------
+ -----------------------------------------------------------
+   phi_eta_ind    : not allocated
+   coords         : associated
+    allocated     :            0           4
+   mdata          : associated
+    allocated     :            0           4
+ -----------------------------------------------------------
+  fieldperiod with tag            2  and parent            1
+   phi_l          :    30.283752220910404     
+   phi_r          :    63.709097041821472     
+   theta_b        :    6.2831853071795658     
+   childs (f,a,l) :            5           9           8
+   childs (e)     :            9
+   sister (f,a,l) :            1           2           2
+   phi_ext        :    30.485108390598931        36.845205144644687        43.855246318963346        50.215343073009130        57.225384247327789        63.585481001373573     
+   bhat_ext       :   0.76317680853876291        1.1848755824504815       0.76317680853876380        1.1848755824504824       0.76317680853876479        1.1848755824504833     
+   dbp_ext        :    1.9852730570590893E-012   8.2156503822261584E-014   2.0073387396735143E-012   7.3552275381416621E-014   2.0340951145669806E-012   6.0840221749458578E-014
+   d2bp_ext       :   0.10776380977530819       -3.6212260058128276E-002  0.10776380977532551       -3.6212260058139822E-002  0.10776380977532996       -3.6212260058082979E-002
+   minmax         :            0           1           0           1           0           1
+ -----------------------------------------------------------
+ Fixing Magnetics in all Propagators - End
+ --------------------------------------------
+ Do the real computation - ripple_solver
+ Use only one propagator for tokamak
+ fieldripple%tag                       2
+ fieldripple%pa_fir%tag                3
+ fieldripple%pa_las%tag                3
+                construct propagator
+ Species:            0
+         596           0         596
+ propagator tag                    3
+ ERROR: maxval(phi_divide) > 1, returning.
+ Error in ripple_solver:            3
+  I try it again            2
+ Species:            0
+         604           0         604
+ propagator tag                    3
+ information for species =            0
+ system size =       599438
+ non-zeros before and after truncation =     41663804    41663790
+ maximum value =    20898816.314022183     
+ factorization completed    537.25625300000002       sec
+ arnoldi: number of iterations =            4
+ ritznum =                (1.0000000000058635,0.0000000000000000)
+ iterator: neutral modes not subtracted =            1
+ iterator: number of bad modes =            0
+           1           0   1090.3767916022264        1.0903767916022265E-002
+           2           0   1.9368884906138428E-003   1.0903767921577420E-002
+ iterator: number of direct iterations =            1
+NEO2_SOLVE_JSON {"system":"axisymmetric","source":1,"driving_species":0,"path":"iteration","converged":true,"increment_tolerance": 1.0000E-005,"iteration_limit":100,"matrix_entries":41663790,"backward_error_by_species":[ 3.6222E-009],"density_constraint_residual": 2.7009E-008,"energy_constraint_residual": 0.0000E+000}
+ iterator: number of bad modes =            0
+           1           0   8317958706.1581268        83179.587061581275     
+           2           0   37162.877133497241        83179.584395972939     
+ iterator: number of direct iterations =            1
+NEO2_SOLVE_JSON {"system":"axisymmetric","source":2,"driving_species":0,"path":"iteration","converged":true,"increment_tolerance": 1.0000E-005,"iteration_limit":100,"matrix_entries":41663790,"backward_error_by_species":[ 1.1394E-005],"density_constraint_residual": 3.2371E-008,"energy_constraint_residual": 0.0000E+000}
+ iterator: number of bad modes =            0
+           1           0   10834.734154001635       0.10834734154001636     
+           2           0   3.5231136460597175E-002  0.10834734233070030     
+ iterator: number of direct iterations =            1
+NEO2_SOLVE_JSON {"system":"axisymmetric","source":3,"driving_species":0,"path":"iteration","converged":true,"increment_tolerance": 1.0000E-005,"iteration_limit":100,"matrix_entries":41663790,"backward_error_by_species":[ 6.4057E-009],"density_constraint_residual": 2.7057E-008,"energy_constraint_residual": 0.0000E+000}
+ Using externally specified Om_tE:   8269.9625396039028     
+ Compute hatOmegaB ...
+ hatOmegaB,hatOmegaE:    3.7956424723780184        7.0376343347471897     
+ information for species =            0
+ system size =       599438
+ non-zeros before and after truncation =     58668596    41691594
+ maximum value =    20898816.314022191     
+ factorization completed    409.84514300000001       sec
+ arnoldi: number of iterations =            1
+ iterator: number of bad modes =            0
+           1           0   152.94703813675051        1.5294703813675053E-003
+           2           0   8.4388234213409173E-008   1.5294703815867240E-003
+ iterator: number of direct iterations =            1
+NEO2_SOLVE_JSON {"system":"nonaxisymmetric","source":1,"driving_species":0,"path":"iteration","converged":true,"increment_tolerance": 1.0000E-005,"iteration_limit":100,"matrix_entries":41691594,"backward_error_by_species":[ 6.4861E-013],"density_constraint_residual": 0.0000E+000,"energy_constraint_residual": 0.0000E+000}
+ iterator: number of bad modes =            0
+           1           0   61395479.811753325        613.95479811753330     
+           2           0   4.8361694006799273E-002   613.95479812933820     
+ iterator: number of direct iterations =            1
+NEO2_SOLVE_JSON {"system":"nonaxisymmetric","source":2,"driving_species":0,"path":"iteration","converged":true,"increment_tolerance": 1.0000E-005,"iteration_limit":100,"matrix_entries":41691594,"backward_error_by_species":[ 4.6503E-014],"density_constraint_residual": 0.0000E+000,"energy_constraint_residual": 0.0000E+000}
+ iterator: number of bad modes =            0
+           1           0   917.93048228349414        9.1793048228349418E-003
+           2           0   5.9121269140294313E-007   9.1793048242151658E-003
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG
+ iterator: number of direct iterations =            1
+NEO2_SOLVE_JSON {"system":"nonaxisymmetric","source":3,"driving_species":0,"path":"iteration","converged":true,"increment_tolerance": 1.0000E-005,"iteration_limit":100,"matrix_entries":41691594,"backward_error_by_species":[ 1.9247E-013],"density_constraint_residual": 0.0000E+000,"energy_constraint_residual": 0.0000E+000}
+ solving completed          15.908243999999968       sec
+NEO2_OM_TE   8.2699625396039028E+03
+ ------------------------------
+ Er (inverted from prescribed Om_tE):   0.11532685523226338     
+ ------------------------------
+ WARNING: sanity check check_ambipolarity_condition_density failed.
+   Relative error:    1.0000000000000000     
+ WARNING: sanity check check_ambipolarity_condition_temperature failed.
+   Relative error:    1.0000000000000000     
+ WARNING: sanity check check_ambipolarity_condition_from_parallel_field failed.
+   Relative error:    1.0000000000000000     
+ WARNING: sanity check check_ambipolarity_condition_from_radial_field failed.
+   Relative error:    1.0000000000000000     
+ WARNING: sanity check check_independence_radial_electric_field_condition failed.
+   Relative error:    1.0000000000000000     
+ WARNING: sanity checks of the D1-_AX coefficients failed.
+ WARNING: particle flux ambipolarity could not be checked,
+   as isw_calc_Er is not 1 (current value:           2 )
+ WARNING: sanity check of ambipolarity of particle flux failed.
+  
+ Time for construction      :   3.0000000030838692E-006
+ Time for solver            :   0.0000000000000000     
+ Time for joining in period :   0.0000000000000000     
+ Time for advanced joining  :   0.0000000000000000     
+ Time for final joining     :   0.0000000000000000     
+  
+ Total Time for joining     :   0.0000000000000000     
+ Total Time in module       :   0.0000000000000000     
+  
+ user CPU time used:                  1036 s                462406  us
+ system CPU time used:                     9 s                967030  us
+ maximum resident set size:              16082484
+ integral shared memory size:                     0
+ integral unshared data size:                     0
+ integral unshared stack size:                     0
+ page reclaims (soft page faults):                609124
+ page faults (hard page faults):                     3
+ swaps:                     0
+ block input operations:                  1944
+ block output operations:                  1704
+ IPC messages sent:                     0
+ IPC messages received:                     0
+ signals received:                     0
+ voluntary context switches:                 28718
+ involuntary context switches:                131256
