@@ -15,3 +15,6 @@
 !*/stellgap_opengrid/stellgap_continuum.npz
 !*/out/band.png
 !*/global/w7x_gap_modes.png
+# The ITPA state is small and read by MILCA's ideal_alfven_itpa test.
+!itpa/wout_itpa201.nc
+!itpa/itpa201.bc
