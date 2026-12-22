@@ -16,6 +16,8 @@ torus.
 - The comparison uses the rows with 301 surfaces. Rows with 99 show the effect of
   the equilibrium grid.
 - W7-X: Lambda is not converged in `core_s`.
+- QA at 1 % beta: Lambda is not converged in the range of n. n = -8 is nine times
+  as unstable as n = -2.
 - `milca/q3-2-*` to `q3-4-*` are the QA at 2 to 4 % beta, where neither code has
   a converged lowest eigenvalue.
 
