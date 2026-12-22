@@ -1,0 +1,46 @@
+family: chart boozer
+family: iota axis, edge   0.4135   0.4255, harmonics 120, unknowns  61080
+family: Gamma  4.66163E-02  5.82209E-15, residual 3.8E-11, dominant (m, n)  14  -6, share 0.313, resonant rho-1.0000
+  (m, n), share  13  -6  0.1223
+  (m, n), share  14  -6  0.3133
+  (m, n), share  15  -6  0.2078
+  (m, n), share  16  -6  0.0534
+  (m, n), share  18  -8  0.0527
+  (m, n), share  19  -8  0.0734
+family: Gamma  4.98775E-02 -6.32844E-16, residual 6.0E-11, dominant (m, n)  14  -6, share 0.211, resonant rho-1.0000
+  (m, n), share  13  -6  0.0730
+  (m, n), share  14  -6  0.2109
+  (m, n), share  15  -6  0.1980
+  (m, n), share  16  -6  0.0842
+  (m, n), share  17  -8  0.0561
+  (m, n), share  18  -8  0.1158
+  (m, n), share  19  -8  0.1157
+  (m, n), share  20  -8  0.0545
+family: Gamma  4.27410E-02  1.13727E-14, residual 7.1E-11, dominant (m, n)  10  -4, share 0.438, resonant rho-1.0000
+  (m, n), share   8  -4  0.0513
+  (m, n), share   9  -4  0.4236
+  (m, n), share  10  -4  0.4377
+  (m, n), share  11  -4  0.0695
+family: Gamma  3.89388E-02  1.40851E-14, residual 7.5E-11, dominant (m, n)  14  -6, share 0.148, resonant rho-1.0000
+  (m, n), share  13  -6  0.0685
+  (m, n), share  14  -6  0.1477
+  (m, n), share  15  -6  0.1229
+  (m, n), share  16  -6  0.0718
+  (m, n), share  17  -8  0.0686
+  (m, n), share  18  -8  0.1415
+  (m, n), share  19  -8  0.1394
+  (m, n), share  20  -8  0.0786
+family: Gamma  3.36222E-02  8.38626E-15, residual 6.3E-11, dominant (m, n)  14  -6, share 0.180, resonant rho-1.0000
+  (m, n), share  10  -4  0.0631
+  (m, n), share  13  -6  0.1066
+  (m, n), share  14  -6  0.1798
+  (m, n), share  15  -6  0.1171
+  (m, n), share  16  -6  0.0534
+  (m, n), share  18  -8  0.0735
+  (m, n), share  19  -8  0.0899
+  (m, n), share  20  -8  0.0634
+family: Gamma  3.10076E-02  1.21685E-14, residual 5.2E-08, dominant (m, n)   5  -2, share 0.724, resonant rho-1.0000
+  (m, n), share   4  -2  0.2013
+  (m, n), share   5  -2  0.7236
+  (m, n), share   6  -2  0.0604
+PASS stellarator benchmarks (family)

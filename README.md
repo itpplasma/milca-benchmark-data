@@ -15,7 +15,7 @@ exist only when it is given.
 
 | Directory | Content |
 |---|---|
-| `benchmarks/stellarator-stability` | ideal stability of LHD, W7-X and precise QA with MILCA and TERPSICHORE |
+| `benchmarks/stellarator-stability` | ideal and resistive stability of LHD, W7-X, W7-A, precise QA and QH with MILCA, TERPSICHORE, M3D-C1 and JOREK |
 | `benchmarks/alfven` | Alfvén continua and modes with MILCA, ALFVEX and STELLGAP |
 | `benchmarks/orbit-spectrum` | toroidal torque with MILCA, NEO-RT and NEO-2 |
 | `benchmarks/flux-map-standard`, `benchmarks/label-qa` | VMEC++ surfaces of public equilibria |

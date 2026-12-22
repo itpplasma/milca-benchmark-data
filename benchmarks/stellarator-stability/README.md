@@ -23,7 +23,9 @@ torus.
 
 Inputs and commands:
 [MILCA benchmark directory](https://github.com/itpplasma/milca/tree/main/benchmarks/stellarator-stability).
-Evaluation: [stability.md](https://github.com/itpplasma/milca/blob/main/docs/stability.md).
+Growth rates of ideal and resistive modes against M3D-C1, JOREK and published codes are in
+[growth/](growth/README.md).
+Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/main/docs/stability-benchmarks.md).
 
 ## Sources
 

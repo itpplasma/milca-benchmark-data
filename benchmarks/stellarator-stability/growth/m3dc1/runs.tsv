@@ -1,0 +1,10 @@
+run	triangles	planes	dt	resistivity	viscosity
+f3	3432	8	0.5	1e-6	1e-5
+f2	3432	8	1	1e-6	3e-5
+f7	3432	8	0.5	1e-6	3e-5
+g7	13728	8	0.5	1e-6	3e-5
+e2	3432	8	1	1e-5	3e-5
+e1	3432	8	1	1e-7	3e-5
+e3	3432	8	1	1e-6	1e-4
+e4	3432	8	1	1e-7	1e-4
+h1	3432	8	0.5	1e-7	1e-5

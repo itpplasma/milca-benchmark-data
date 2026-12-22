@@ -1,0 +1,27 @@
+case	pressure_axis_Pa	beta_percent	iota0	eta_Ohm_m	m	n	code	growth_rate	source
+W7-A tearing	1	2.3e-5		1.938e-7	2	1	CASTOR3D	3.71e3	Fig. 3
+W7-A tearing	1	2.3e-5		1.938e-7	2	1	NIMSTELL	3.62e3	Fig. 3
+W7-A tearing	1	2.3e-5		1.938e-7	2	1	JOREK	3.3e3	Fig. 3
+W7-A tearing	1	2.3e-5		1.938e-6	2	1	CASTOR3D	1.075e4	Fig. 3
+W7-A tearing	1	2.3e-5		1.938e-6	2	1	JOREK	1.05e4	Fig. 3
+W7-A tearing	1	2.3e-5		1.938e-5	2	1	CASTOR3D	1.625e4	Fig. 3
+W7-A tearing	10	2.3e-4		1.938e-6	2	1	CASTOR3D	1.047e4	Fig. 3
+W7-A tearing	10	2.3e-4		1.938e-6	2	1	JOREK	1.025e4	Fig. 3
+W7-A tearing	100	2.3e-3		1.938e-6	2	1	CASTOR3D	8.22e3	Fig. 3
+W7-A tearing	100	2.3e-3		1.938e-6	2	1	JOREK	7.42e3	Fig. 3
+W7-A ballooning	5000	0.11		1.938e-7		10	CASTOR3D	9.82e4	Fig. 7
+W7-A ballooning	5000	0.11		1.938e-7		10	NIMSTELL	1.041e5	Fig. 7
+W7-A ballooning	5000	0.11		1.938e-7		10	JOREK	9.23e4	Fig. 7
+W7-A ballooning	5000	0.11		5.814e-7		10	CASTOR3D	1.584e5	Fig. 7
+W7-A ballooning	5000	0.11		5.814e-7		10	NIMSTELL	1.643e5	Fig. 7
+W7-A ballooning	5000	0.11		5.814e-7		10	JOREK	1.572e5	Fig. 7
+W7-A ballooning	10000	0.21		1.938e-7		10	CASTOR3D	1.973e5	Fig. 7
+W7-A ballooning	10000	0.21		1.938e-7		10	NIMSTELL	2.072e5	Fig. 7
+W7-A ballooning	10000	0.21		1.938e-7		10	JOREK	2.007e5	Fig. 7
+W7-A ballooning	10000	0.21		5.814e-7		10	CASTOR3D	2.677e5	Fig. 7
+W7-A ballooning	10000	0.21		5.814e-7		10	NIMSTELL	2.79e5	Fig. 7
+W7-A ballooning	10000	0.21		5.814e-7		10	JOREK	2.72e5	Fig. 7
+QH interchange		2.5	1.02	1.847e-8	4	4	CASTOR3D	6.2e4	Fig. 15
+QH interchange		2.5	1.03	1.847e-8	4	4	CASTOR3D	4.5e4	Fig. 15
+QH interchange		5	1.02	1.847e-8	4	4	CASTOR3D	1.10e5	Fig. 15
+QH interchange		5	1.03	1.847e-8	4	4	CASTOR3D	1.005e5	Fig. 15

@@ -1,0 +1,10 @@
+family: chart boozer
+family: iota axis, edge  -1.1004  -1.0803, harmonics 247, unknowns  70889
+family: eigenvalues below target   41
+family: Lambda -1.1606E-02, dominant (m, n)   4   4, share 0.578
+family: Lambda -1.2210E-02, dominant (m, n)  15  16, share 0.229
+family: Lambda -1.2656E-02, dominant (m, n)  15  16, share 0.410
+family: Lambda -1.2899E-02, dominant (m, n) -15 -16, share 0.407
+family: Lambda -1.0819E-02, dominant (m, n)  -4  -4, share 0.815
+family: Lambda -1.3324E-02, dominant (m, n)   4   4, share 0.256
+PASS stellarator benchmarks (family)
