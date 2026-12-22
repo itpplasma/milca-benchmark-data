@@ -1,5 +1,5 @@
 {
- "deck": "/Users/markl_m/code/vmecpp/examples/data/input.nfp4_QH_warm_start",
+ "deck": "input.nfp4_QH_warm_start",
  "vmecpp": "0.9.3",
  "ns": [
   16,
@@ -52,5 +52,5 @@
  "volume": 0.3988921143574703,
  "phiedge": 0.048000000000000057,
  "nfp": 4,
- "wout_iota": "/Users/markl_m/code/MILCA-wt-vmec/benchmarks/flux-map-standard/qh/work/wout_qh_iota.nc"
+ "wout_iota": "qh/work/wout_qh_iota.nc"
 }

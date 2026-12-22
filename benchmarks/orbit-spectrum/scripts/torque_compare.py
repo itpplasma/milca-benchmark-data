@@ -55,7 +55,7 @@ for c, lab in enumerate(labels):
 tot_ref = sum(sum(v) for v in ref.values())
 tot_milca = sum(sum(v) for v in t_milca.values())
 axes[0].set_ylabel("|dT/ds| per harmonic (N m)")
-axes[0].set_title("NTV torque on deuterium, AUG-like case of NEO-RT, s = 0.5, n = -2")
+axes[0].set_title("NTV torque on deuterium, NEO-RT golden record, s = 0.5, n = -2")
 axes[0].legend(fontsize=7, ncol=2)
 axes[1].set_xlabel("bounce harmonic mth (NEO-RT labels)")
 axes[1].set_ylabel("relative difference\nto NEO-RT, 8192 speeds")

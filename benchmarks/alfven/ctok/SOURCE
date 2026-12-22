@@ -1,0 +1,2 @@
+CTOK test problem of STELLGAP and AE3D (ORNL-Fusion, MIT): fourier.dat and plasma.dat of stellgap_test_problem.tar.gz,
+as used by uwplasma/ALFVEX (MIT) tests/data/make_stellgap_ctok_edge.py. The Boozer file is tests/data/boozmn_ctok.nc there.

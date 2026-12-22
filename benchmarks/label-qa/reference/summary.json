@@ -33,7 +33,7 @@
   "s=1.0": 0.0,
   "iota": 4.507288650557051e-05
  },
- "xvmec": "/Users/markl_m/code/VMEC2000/build-cm/build/bin/xvmec",
+ "xvmec": "xvmec",
  "xvmec_time_current_free_s": 53.78798791603185,
  "xvmec_time_iota_s": 52.77287020790391,
  "xvmec_vs_vmecpp_current_free": {

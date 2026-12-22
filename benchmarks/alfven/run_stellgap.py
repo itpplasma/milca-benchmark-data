@@ -16,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 
-tools = Path(os.environ.get("STELLGAP_TOOLS", "/mnt/storage/tools/stellgap-9be3aa9"))
+tools = Path(os.environ["STELLGAP_TOOLS"])
 case_path = Path(sys.argv[1]).resolve()
 case = tomllib.loads(case_path.read_text())
 root = case_path.parent
@@ -24,7 +24,7 @@ work = root / os.environ.get("STELLGAP_WORK", "stellgap")
 shutil.rmtree(work, ignore_errors=True)
 work.mkdir()
 ext = "case"
-shutil.copy(root / case["boozmn"], work / f"boozmn_{ext}.nc")
+shutil.copy(root / os.path.expandvars(case["boozmn"]), work / f"boozmn_{ext}.nc")
 
 harmonics = np.array(case["harmonics"], dtype=int)
 by_n = defaultdict(list)

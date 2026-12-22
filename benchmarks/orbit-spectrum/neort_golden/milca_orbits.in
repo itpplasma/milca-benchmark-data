@@ -1,5 +1,5 @@
-/home/ert/proj/milca-benchmark-data/benchmarks/orbit-spectrum/neort_golden/in_file
-/home/ert/proj/milca-benchmark-data/benchmarks/orbit-spectrum/neort_golden/in_file_pert_unique
+in_file
+in_file_pert_unique
 0.5 2 128
 2.01356298520944 1 1e19 0 1000 0 8269.962539603903
 -12 12 3 1e-6

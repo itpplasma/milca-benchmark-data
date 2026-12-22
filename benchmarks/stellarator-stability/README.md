@@ -25,7 +25,7 @@ Evaluation: [stability.md](https://github.com/itpplasma/milca/blob/main/docs/sta
 
 ## Sources
 
-The boundaries are published: LHD in Nakamura et al., PPPL-3092 (1995), W7-X in
-C. Nuehrenberg, Phys. Plasmas 3, 2401 (1996), QA in Landreman and Paul, Phys. Rev.
+The boundaries are published: LHD in Nakamura et al., [PPPL-3092](https://www.osti.gov/biblio/39091) (1995), W7-X in
+C. Nuehrenberg, [Phys. Plasmas 3, 2401](https://doi.org/10.1063/1.871924) (1996), QA in Landreman and Paul, Phys. Rev.
 Lett. 128, 035001 (2022). All runs are our own, with VMEC++ (MIT), MILCA and
 TERPSICHORE 1.2 (Apache-2.0) with the repairs of krystophny/terpsichore.

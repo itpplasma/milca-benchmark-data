@@ -1,5 +1,5 @@
 wall s     418.47
-	Command being timed: "env OMP_NUM_THREADS=8 /mnt/storage/wt/MILCA/a1-continuum-20261216/build/ntv_profile k1e-04_L120.in"
+	Command being timed: "env OMP_NUM_THREADS=8 ntv_profile k1e-04_L120.in"
 	User time (seconds): 2303.61
 	System time (seconds): 35.37
 	Percent of CPU this job got: 558%

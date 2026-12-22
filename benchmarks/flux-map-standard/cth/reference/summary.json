@@ -1,5 +1,5 @@
 {
- "deck": "/Users/markl_m/code/vmecpp/examples/data/input.cth_like_fixed_bdy",
+ "deck": "input.cth_like_fixed_bdy",
  "vmecpp": "0.9.3",
  "ns": [
   16,
@@ -52,5 +52,5 @@
  "volume": 0.31539671012331183,
  "phiedge": -0.03500000000000005,
  "nfp": 5,
- "wout_iota": "/Users/markl_m/code/MILCA-wt-vmec/benchmarks/flux-map-standard/cth/work/wout_cth_iota.nc"
+ "wout_iota": "cth/work/wout_cth_iota.nc"
 }

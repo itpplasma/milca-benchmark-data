@@ -1,7 +1,7 @@
 # Shear-Alfvén continuum: MILCA, ALFVEX and STELLGAP
 
 MILCA's `alfven_continuum` (docs/alfven.md in MILCA) against ALFVEX
-(uwplasma/fax 2.1.0) and STELLGAP (ORNL-Fusion/Stellgap 9be3aa9) on the same
+(uwplasma/ALFVEX 2.1.0) and STELLGAP (ORNL-Fusion/Stellgap 9be3aa9) on the same
 Boozer files. Each case directory holds `case.toml`, `SOURCE` of the VMEC deck,
 STELLGAP's continuum and `out/` with `continuum.png` and `summary.json`.
 
@@ -17,12 +17,12 @@ Reproduce (Python with alfvex, vmecpp, booz_xform, netCDF4; libneo for `.bc`):
 
 ```
 python make_boozer.py qa/input.LandremanPaul2021_QA qa 32 24      # LIBNEO_PYTHON=<libneo>/python
-STELLGAP_TOOLS=<dir> python run_stellgap.py qa/case.toml            # tools built by fax tests/data/make_stellgap_ctok_edge.py
+STELLGAP_TOOLS=<dir> python run_stellgap.py qa/case.toml            # tools built by ALFVEX tests/data/make_stellgap_ctok_edge.py
 MILCA_BUILD=<milca build> python continuum_compare.py qa/case.toml
 ```
 
-CTOK reads `boozmn_ctok.nc` and the STELLGAP answer from a fax checkout next to
-this repository (`~/code/fax`) and `ctok.bc` from `booz_xform_to_bc`.
+CTOK reads `boozmn_ctok.nc` and the STELLGAP answer from the ALFVEX checkout named
+by the environment variable `ALFVEX_DIR` and `ctok.bc` from `booz_xform_to_bc`.
 
 ## Global modes
 

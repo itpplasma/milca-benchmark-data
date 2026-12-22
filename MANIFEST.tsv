@@ -1,117 +1,58 @@
-category	path	milca_commit	subject
-T	benchmarks/equilibrium-gpu/measurements.tsv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/baseline.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/baseline.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/crosschecks/fermi.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/crosschecks/fp.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/crosschecks/slab.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/crosschecks/streaming-comparison.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/crosschecks/streaming.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/crosschecks/transport.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/measured.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/measured.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/modes.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/modes.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/production-consumers.tsv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/reference.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/reference-summary.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/error-control/verification.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/axis.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/iota_coefficients.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/iota.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/pressure.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/summary.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/surface_s0.25.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/surface_s0.50.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/cth/reference/surface_s1.00.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/axis.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/iota_coefficients.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/iota.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/pressure.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/summary.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/surface_s0.25.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/surface_s0.50.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/li383/reference/surface_s1.00.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/axis.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/iota_coefficients.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/iota.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/pressure.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/summary.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/surface_s0.25.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/surface_s0.50.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qa/reference/surface_s1.00.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/axis.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/iota_coefficients.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/iota.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/summary.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/surface_s0.25.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/surface_s0.50.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/qh/reference/surface_s1.00.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/axis.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/iota_coefficients.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/iota.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/pressure.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/summary.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/surface_s0.25.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/surface_s0.50.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/reference/surface_s1.00.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/critical-refinement.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/hagenow-reference.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/lcfs-convergence.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/lcfs.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/q-convergence.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/reference.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/seed.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	benchmarks/freegs/volume-convergence.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/gs-phase1/p2-p3.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/axis.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/iota_coefficients.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/iota.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/summary.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/surface_s0.25.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/surface_s0.50.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/label-qa/reference/surface_s1.00.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/nn2_scaling/local-dense.tsv	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/nn2_scaling/local-krylov.tsv	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/nn2_scaling/local-threads.tsv	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/nn2_scaling/README.md	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/nn2_scaling/scluster-dense-highchi.tsv	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/nn2_scaling/scluster-dense.tsv	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/nn2_scaling/scluster-krylov.tsv	173bc5cd2ed0	Prototype opt-in FFT-JVP coupled solve and record scaling gates
-T	benchmarks/ntv/equivalence.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/ntv/measurement.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-T	benchmarks/ntv/timings.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/pp_fusion_eft.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/pp_fusion_kin6d.json	0e84885113b1	Rename KIN6D modules to MILCA (6 of 7) (#305)
-C	docs/data/pp_fusion_milca.json	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-island-induction.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-island-ledgers.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-island-preconditioner.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-island-preconditioner-time.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-island-time.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-mixed-fourier.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-mixed-section.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-nonlinear-fourier.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	docs/data/vrmhd-pairings.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/dk_surface_helical_ephi1_sfincs.md	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/dk_surface_helical_ephi1_sfincs.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/dk_surface_helical_sfincs.md	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/dk_surface_helical_sfincs.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/nn1_spec/grid_smoke.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/sfincs_mono_exb_refinement.csv	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/sfincs_mono_exb.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/surface_fluxes_sfincs_full.namelist	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/surface_fluxes_sfincs_lorentz.namelist	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/surface_fluxes_sfincs.md	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/surface_fluxes_sfincs.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/surface_phi1_sfincs.md	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/data/surface_phi1_sfincs.txt	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/fixtures/gs_free_xpoint/seed.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/fixtures/gs_synthetic/reference_field.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/fixtures/gs_synthetic/reference_profiles.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/fixtures/gs_synthetic/reference_summary.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/fixtures/shield_torus_a10.eqdsk	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/reference/pp_fusion_eft.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-C	test/reference/pp_fusion_ode.dat	010c0367637a	Test in GitHub's merge queue and nightly on hosted runners (#468)
-A	benchmarks/flux-map-standard/w7x/input.w7x-iota	010c0367637a	VMEC deck of the W7-X case, boundary of vmecpp examples/data/input.w7x
-A	benchmarks/flux-map-standard/qh/reference/pressure.txt	010c0367637a	VMEC++ reference pressure of the QH case
+path	files	content	origin	licence	producer
+LICENSE	1	licence of the data	https://creativecommons.org/licenses/by/4.0/	CC-BY-4.0	-
+LICENSE-MIT	1	licence of the code	own	MIT	-
+README.md	1	overview	own	CC-BY-4.0	-
+CONTRIBUTING.md	1	rules	own	CC-BY-4.0	-
+AGENTS.md	1	rules for agents	own	CC-BY-4.0	-
+CLAUDE.md	1	pointer to AGENTS.md	own	CC-BY-4.0	-
+THIRD_PARTY.md	1	licence notices of included third-party files	own	CC-BY-4.0	-
+MANIFEST.tsv	1	this list	own	CC-BY-4.0	-
+.github/	2	check and pull request template	own	MIT	-
+scripts/	1	repository check	own	MIT	-
+benchmarks/alfven/	31	comparison of MILCA, ALFVEX and STELLGAP: tables, findings, figures	own runs on the public inputs in the SOURCE file of each directory, https://github.com/uwplasma/ALFVEX and https://github.com/ORNL-Fusion/Stellgap	CC-BY-4.0	benchmarks/alfven/*.py
+benchmarks/alfven/*.py	4	scripts	own	MIT	-
+benchmarks/alfven/.gitignore	1	ignored files	own	MIT	-
+benchmarks/alfven/upstream/figures.py	1	script	own	MIT	-
+benchmarks/alfven/ctok/ae3d/modes.py	1	script	own	MIT	-
+benchmarks/alfven/ctok/stellgap/*.dat	2	STELLGAP input of the CTOK test problem	https://github.com/ORNL-Fusion/Stellgap (stellgap_test_problem.tar.gz)	MIT	-
+benchmarks/alfven/itpa/	5	ITPA fast-ion benchmark: VMEC++ state, Boozer file and results	own run of input.ITPA_Konies2018 from https://github.com/uwplasma/ALFVEX	CC-BY-4.0	benchmarks/alfven/itpa/global_compare.py
+benchmarks/alfven/itpa/input.ITPA_Konies2018	1	VMEC input	https://github.com/uwplasma/ALFVEX	MIT	-
+benchmarks/alfven/itpa/input.itpa201	1	the same input with 201 surfaces	https://github.com/uwplasma/ALFVEX	MIT	-
+benchmarks/alfven/itpa/global_compare.py	1	script	own	MIT	-
+benchmarks/alfven/itpa/tae_drive/	265	fast-ion drive scans	own runs on input.ITPA_Konies2018 from https://github.com/uwplasma/ALFVEX	CC-BY-4.0	benchmarks/alfven/itpa/tae_drive/*.sh
+benchmarks/alfven/itpa/tae_drive/*.py	4	scripts	own	MIT	-
+benchmarks/alfven/itpa/tae_drive/*.sh	4	scripts	own	MIT	-
+benchmarks/alfven/itpa/tae_drive/*digitized.csv	3	points read off a published figure	own digitisation of https://doi.org/10.1088/1741-4326/aae4e6	CC-BY-4.0	-
+benchmarks/alfven/knyazev/	9	QA equilibrium of Knyazev et al. and results on it	https://doi.org/10.5281/zenodo.21299908	CC-BY-4.0	benchmarks/alfven/continuum_compare.py
+benchmarks/alfven/knyazev/plot_band.py	1	script	own	MIT	-
+benchmarks/alfven/qa/input.LandremanPaul2021_QA	1	VMEC input	https://github.com/hiddenSymmetries/simsopt	MIT	-
+benchmarks/alfven/w7x/input.w7x	1	VMEC input	https://github.com/proximafusion/vmecpp	MIT	-
+benchmarks/alfven/w7x/global_compare.py	1	script	own	MIT	-
+benchmarks/equilibrium-gpu/	1	timings	own timings on synthetic arrays	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/equilibrium-gpu
+benchmarks/error-control/	16	timings and errors of analytic cases	own runs of analytic cases	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/error-control
+benchmarks/flux-map-standard/	40	VMEC++ reference surfaces of public decks	own runs of decks from https://github.com/hiddenSymmetries/simsopt and https://github.com/proximafusion/vmecpp	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/flux-map-standard
+benchmarks/flux-map-standard/w7x/input.w7x-iota	1	VMEC input with prescribed transform	https://github.com/proximafusion/vmecpp	MIT	https://github.com/itpplasma/milca/tree/main/benchmarks/flux-map-standard
+benchmarks/freegs/	8	FreeGS results of its example 01	own run of https://github.com/freegs-plasma/freegs	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/freegs
+benchmarks/gs-phase1/	1	convergence on analytic Solov'ev equilibria	own runs of analytic Solov'ev equilibria	CC-BY-4.0	https://github.com/itpplasma/milca
+benchmarks/label-qa/	7	VMEC++ and VMEC reference of the precise QA	own run of a deck from https://github.com/hiddenSymmetries/simsopt	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/label-qa
+benchmarks/nn2_scaling/	7	timings on a synthetic island case	own timings on a synthetic island	CC-BY-4.0	https://github.com/itpplasma/milca
+benchmarks/ntv/	3	timings on a synthetic kernel	own timings on a synthetic kernel	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/ntv
+benchmarks/orbit-spectrum/	229	NEO-RT, NEO-2 and MILCA results on the NEO-RT golden record	own runs on https://github.com/itpplasma/NEO-RT	CC-BY-4.0	SOURCE file of each directory
+benchmarks/orbit-spectrum/dk_ntv_limit/*.sh	4	scripts	own	MIT	-
+benchmarks/orbit-spectrum/scripts/	3	scripts	own	MIT	-
+benchmarks/orbit-spectrum/neo2_ql/*in_file*	22	links to the NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
+benchmarks/orbit-spectrum/neo2_ql/neo.in	1	NEO-2 input template	https://github.com/itpplasma/NEO-2	MIT	-
+benchmarks/orbit-spectrum/neo2_ql/scratch_sources.patch	1	patch of NEO-2 for two diagnostic runs	https://github.com/itpplasma/NEO-2	MIT	-
+benchmarks/orbit-spectrum/neort_golden/in_file	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
+benchmarks/orbit-spectrum/neort_golden/in_file_pert	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
+benchmarks/orbit-spectrum/neort_golden/in_file_pert_unique	1	the same without repeated modes	https://github.com/itpplasma/NEO-RT	MIT	benchmarks/orbit-spectrum/scripts/unique_pert.py
+benchmarks/orbit-spectrum/neort_golden/plasma.in	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
+benchmarks/orbit-spectrum/neort_golden/profile.in	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
+benchmarks/orbit-spectrum/neort_golden/driftorbit.in	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
+benchmarks/stellarator-stability/	77	ideal stability of LHD, W7-X and QA with MILCA and TERPSICHORE	own runs on boundaries of LHD (https://www.osti.gov/biblio/39091), W7-X (https://doi.org/10.1063/1.871924) and precise QA (https://doi.org/10.1103/PhysRevLett.128.035001)	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/stellarator-stability
+docs/data/	12	data of MILCA documentation figures (proton fusion, resistive MHD)	own runs: analytic MHD fields and the Reid potential, https://doi.org/10.1016/0003-4916(68)90126-7, and with effective field theory, https://doi.org/10.1016/S0370-2693(01)01152-2	CC-BY-4.0	https://github.com/itpplasma/milca
+test/data/	13	SFINCS and SPEC references on synthetic fields	own runs of https://github.com/landreman/sfincs and https://github.com/PrincetonUniversity/SPEC	CC-BY-4.0	Markdown file next to the data
+test/fixtures/gs_free_xpoint/	1	FreeGSNKE solution of a synthetic tokamak	own run of FreeGSNKE on a synthetic tokamak	CC-BY-4.0	https://github.com/itpplasma/milca/blob/main/test/gs_free_xpoint.cmake
+test/fixtures/gs_synthetic/	3	reference solution of an analytic equilibrium	own, analytic equilibrium	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/test/fixtures/gs_synthetic
+test/fixtures/shield_torus_a10.eqdsk	1	CHEASE equilibrium of a synthetic circular tokamak	own run of CHEASE on a synthetic tokamak	CC-BY-4.0	https://github.com/itpplasma/milca/blob/main/test/fixtures/shield_torus_a10.md
+test/reference/	2	proton fusion references	own calculations with the Reid potential, https://doi.org/10.1016/0003-4916(68)90126-7, and with effective field theory, https://doi.org/10.1016/S0370-2693(01)01152-2	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/test/reference

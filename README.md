@@ -1,34 +1,42 @@
 # MILCA benchmark data
 
-Reference results, comparator outputs and run inputs that MILCA
-([itpplasma/milca](https://github.com/itpplasma/milca)) reads for its
-benchmarks and its documentation figures. Paths mirror MILCA's tree, so MILCA
-reads them with `-DMILCA_DATA_DIR=<this checkout>` (CMake) or `MILCA_DATA_DIR`
-(scripts). Tests and benchmarks that need them are registered only when the
-directory is given.
+Reference results, outputs of comparison codes and run inputs of
+[MILCA](https://github.com/itpplasma/milca), a code for plasma equilibrium,
+stability and transport. MILCA reads them in tests, benchmarks and documentation
+figures. Paths mirror MILCA's tree:
 
-Everything here is our own computation or comes from public, openly licensed
-sources. Each case directory names its inputs and their origin in `SOURCE` or
-`README.md`. Large files that the scripts regenerate (VMEC and booz_xform
-output, `.bc` conversions, STELLGAP work files) are not tracked, see
-`benchmarks/alfven/.gitignore`.
+```sh
+git clone https://github.com/itpplasma/milca-benchmark-data
+cmake --preset cpu -DMILCA_DATA_DIR=$PWD/milca-benchmark-data   # in MILCA's source directory
+```
 
-`MANIFEST.tsv` lists the files carried over from MILCA's history with their
-category and the MILCA commit they were taken from:
+Scripts read the environment variable `MILCA_DATA_DIR`. Tests that need the data
+exist only when it is given.
 
-| category | content |
+| Directory | Content |
 |---|---|
-| A | VMEC++ reference surfaces of the standard public decks |
-| T | timing and scaling records measured on the workstation and sCluster |
-| C | computed fixtures and references of public codes on synthetic or public inputs (SFINCS, FreeGS, CHEASE, SPECTRE, pp fusion) and the data behind the docs figures |
+| `benchmarks/stellarator-stability` | ideal stability of LHD, W7-X and precise QA with MILCA and TERPSICHORE |
+| `benchmarks/alfven` | Alfvén continua and modes with MILCA, ALFVEX and STELLGAP |
+| `benchmarks/orbit-spectrum` | toroidal torque with MILCA, NEO-RT and NEO-2 |
+| `benchmarks/flux-map-standard`, `benchmarks/label-qa` | VMEC++ surfaces of public equilibria |
+| `benchmarks/freegs`, `benchmarks/gs-phase1` | axisymmetric equilibria |
+| `benchmarks/equilibrium-gpu`, `error-control`, `nn2_scaling`, `ntv` | timings and error measurements |
+| `docs/data` | data of documentation figures |
+| `test` | references of MILCA's tests |
 
-Later additions (`benchmarks/alfven`, `benchmarks/orbit-spectrum`,
-`benchmarks/stellarator-stability`) carry their
-provenance in their own `SOURCE` or `README.md` files.
+`MANIFEST.tsv` gives origin, licence and producer of every file. A row with a
+directory or pattern covers all files under it, and the longest matching row
+applies. `files` is the number of files a row applies to, so every new file needs
+an edit of the manifest.
 
 ## Licence
 
-Our own results, scripts and figures: CC-BY-4.0 (`LICENSE`). Third-party
-inputs keep their licences, named in the `SOURCE` file of their directory
-(for example the VMEC decks of vmecpp and simsopt, MIT, the NEO-RT golden
-record, MIT, and the Knyazev et al. data, CC-BY-4.0).
+Data, text and figures are [CC BY 4.0](LICENSE), scripts are [MIT](LICENSE-MIT).
+Third-party files keep their licence, see [THIRD_PARTY.md](THIRD_PARTY.md).
+Attribution: "MILCA contributors, milca-benchmark-data" with a link to this
+repository.
+
+## Contributions
+
+Only open data with a public origin is accepted. The rules are in
+[CONTRIBUTING.md](CONTRIBUTING.md).

@@ -28,7 +28,7 @@ milca_bin = Path(os.environ.get("MILCA_BUILD", "")) / "alfven_continuum"
 harmonics = np.array(case["harmonics"], dtype=int)
 rho = float(case["density"])
 parity = int(case.get("parity", 0))
-boozmn = (root / case["boozmn"]).resolve()
+boozmn = (root / os.path.expandvars(case["boozmn"])).resolve()
 bc = (root / case["bc"]).resolve()
 
 # ALFVEX on the boozmn half-grid surfaces; MILCA on the same s.
@@ -66,7 +66,7 @@ summary["milca_vs_alfvex"] = {"max": float(err_ax.max()), "mean": float(err_ax.m
 
 ref = None
 if "stellgap" in case:
-    ref = np.load(root / case["stellgap"])
+    ref = np.load(root / os.path.expandvars(case["stellgap"]))
     s_ref = ref["s"] - case.get("stellgap_shift", 0.0)
     inside = (s > s_ref[0]) & (s < s_ref[-1])
     expected = np.stack([np.interp(s[inside], s_ref, col) for col in ref["khz"].T], axis=1)
