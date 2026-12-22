@@ -1,0 +1,31 @@
+# Ideal stability of LHD, W7-X and precise QA: MILCA and TERPSICHORE
+
+`ledger.tsv` has one row per run. `Lambda` = omega^2 mu_0 rho R_0^2/B_0^2 is the
+lowest eigenvalue, negative for an unstable mode, and empty when none lies below
+the threshold. The modes are exp(i(m theta + n zeta)) with n counted over the full
+torus.
+
+| Column | Meaning |
+|---|---|
+| `surfaces` | flux surfaces of the VMEC++ equilibrium |
+| `core_s` | normalised toroidal flux inside which MILCA sets the displacement to zero |
+| `count_below` | eigenvalues below `threshold`, for TERPSICHORE below its shift |
+| `output` | program output, for TERPSICHORE the eigenvalue lines of unit 16, with the input deck next to it |
+| `settings` | MILCA command line without the wout file, for TERPSICHORE the raw eigenvalue in 1/m^2 and its factor to `Lambda` |
+
+- The comparison uses the rows with 301 surfaces. Rows with 99 show the effect of
+  the equilibrium grid.
+- W7-X: Lambda is not converged in `core_s`.
+- `milca/q3-2-*` to `q3-4-*` are the QA at 2 to 4 % beta, where neither code has
+  a converged lowest eigenvalue.
+
+Inputs and commands:
+[MILCA benchmark directory](https://github.com/itpplasma/milca/tree/main/benchmarks/stellarator-stability).
+Evaluation: [stability.md](https://github.com/itpplasma/milca/blob/main/docs/stability.md).
+
+## Sources
+
+The boundaries are published: LHD in Nakamura et al., PPPL-3092 (1995), W7-X in
+C. Nuehrenberg, Phys. Plasmas 3, 2401 (1996), QA in Landreman and Paul, Phys. Rev.
+Lett. 128, 035001 (2022). All runs are our own, with VMEC++ (MIT), MILCA and
+TERPSICHORE 1.2 (Apache-2.0) with the repairs of krystophny/terpsichore.

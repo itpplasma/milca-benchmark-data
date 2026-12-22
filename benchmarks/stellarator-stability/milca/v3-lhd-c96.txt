@@ -1,0 +1,6 @@
+family: chart boozer
+family: iota axis, edge  -0.3542  -1.1968, harmonics  36, unknowns  31068
+family: n0  2, eigenvalues below -delta    0
+family: lowest eigenvalue not found
+PASS stellarator benchmarks (family)
+mem_guard: peak 3708 MiB

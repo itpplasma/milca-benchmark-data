@@ -22,8 +22,9 @@ category and the MILCA commit they were taken from:
 | T | timing and scaling records measured on the workstation and sCluster |
 | C | computed fixtures and references of public codes on synthetic or public inputs (SFINCS, FreeGS, CHEASE, SPECTRE, pp fusion) and the data behind the docs figures |
 
-Later additions (`benchmarks/alfven`, `benchmarks/orbit-spectrum`) carry their
-provenance in their own `SOURCE` files.
+Later additions (`benchmarks/alfven`, `benchmarks/orbit-spectrum`,
+`benchmarks/stellarator-stability`) carry their
+provenance in their own `SOURCE` or `README.md` files.
 
 ## Licence
 

@@ -1,0 +1,6 @@
+family: chart boozer
+family: iota axis, edge  -0.4104  -1.1798, harmonics  36, unknowns  15516
+family: n0  2, eigenvalues below -delta    6
+family: lowest Lambda by inertia bisection -2.9046E-06
+PASS stellarator benchmarks (family)
+mem_guard: peak 1787 MiB
