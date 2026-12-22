@@ -1,6 +1,6 @@
 # Third-party files
 
-`MANIFEST.tsv` marks each file. All sources below except the Zenodo archive use
+`MANIFEST.tsv` marks each file. All sources below except the Zenodo archives use
 the MIT licence, whose text is in [LICENSE-MIT](LICENSE-MIT), with these
 copyright notices:
 
@@ -16,3 +16,7 @@ copyright notices:
 Knyazev et al., [doi:10.5281/zenodo.21299908](https://doi.org/10.5281/zenodo.21299908),
 is CC BY 4.0. The continuum in `benchmarks/alfven/knyazev` is reduced from that
 archive.
+
+Landreman, Buller and Drevlak, [doi:10.5281/zenodo.6810762](https://doi.org/10.5281/zenodo.6810762),
+is CC BY 4.0. The VMEC input in `benchmarks/stellarator-stability/qh` is an
+unmodified copy from that archive.

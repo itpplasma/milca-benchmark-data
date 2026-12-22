@@ -50,6 +50,7 @@ benchmarks/orbit-spectrum/neort_golden/plasma.in	1	NEO-RT golden record input	ht
 benchmarks/orbit-spectrum/neort_golden/profile.in	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
 benchmarks/orbit-spectrum/neort_golden/driftorbit.in	1	NEO-RT golden record input	https://github.com/itpplasma/NEO-RT	MIT	-
 benchmarks/stellarator-stability/	78	ideal stability of LHD, W7-X and QA with MILCA and TERPSICHORE	own runs on boundaries of LHD (https://www.osti.gov/biblio/39091), W7-X (https://doi.org/10.1063/1.871924) and precise QA (https://doi.org/10.1103/PhysRevLett.128.035001)	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/stellarator-stability
+benchmarks/stellarator-stability/qh/	1	VMEC input of a quasi-helical configuration at 2.5 % beta	https://doi.org/10.5281/zenodo.6810762	CC-BY-4.0	https://doi.org/10.5281/zenodo.6810762
 docs/data/	12	data of MILCA documentation figures (proton fusion, resistive MHD)	own runs: analytic MHD fields and the Reid potential, https://doi.org/10.1016/0003-4916(68)90126-7, and with effective field theory, https://doi.org/10.1016/S0370-2693(01)01152-2	CC-BY-4.0	https://github.com/itpplasma/milca
 test/data/	13	SFINCS and SPEC references on synthetic fields	own runs of https://github.com/landreman/sfincs and https://github.com/PrincetonUniversity/SPEC	CC-BY-4.0	Markdown file next to the data
 test/fixtures/gs_free_xpoint/	1	FreeGSNKE solution of a synthetic tokamak	own run of FreeGSNKE on a synthetic tokamak	CC-BY-4.0	https://github.com/itpplasma/milca/blob/main/test/gs_free_xpoint.cmake
