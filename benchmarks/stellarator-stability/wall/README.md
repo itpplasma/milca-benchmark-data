@@ -23,4 +23,8 @@ The meshes are `ring_mesh.py 1.2 0.04 5 rw REFINEMENT 0 1.06` for the cylinder a
 [MILCA benchmark directory](https://github.com/itpplasma/milca/tree/main/benchmarks/stellarator-stability)
 writes the VMEC++ equilibrium for MILCA and the geqdsk file for M3D-C1.
 
+`denoff` and `dendelt` are the position and half width of the density step, in units of the normalized flux.
+Runs with `eta_wall` = 1 have no effective wall. The run n3-e1 reads a geqdsk file of 1025 points, all others 513.
+The runs n3-j* have `iohmic_heating = 0` and `irad_heating = 0`.
+
 The magnetic energy of the run n3-z3 grows faster than its kinetic energy. It gives no growth rate.
