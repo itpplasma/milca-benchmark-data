@@ -15,7 +15,9 @@ torus.
 
 - The comparison uses the rows with 301 surfaces. Rows with 99 show the effect of
   the equilibrium grid.
-- W7-X: Lambda is not converged in `core_s`.
+- W7-X: compare MILCA at `core_s` = 0.001 with TERPSICHORE at 601 surfaces.
+- TERPSICHORE drops the harmonics (0, n) with n < 0 unless they stand in the row -n of its mode table. The decks
+  here hold them there.
 - QA at 1 % beta: Lambda is not converged in the range of n. n = -8 is nine times
   as unstable as n = -2.
 - `milca/q3-2-*` to `q3-4-*` are the QA at 2 to 4 % beta, where neither code has

@@ -1,0 +1,8 @@
+family: chart boozer
+family: iota axis, edge  -0.4499  -1.1664, harmonics  36, unknowns  15516
+family: n0  2, eigenvalues below -delta    2
+family: lowest Lambda -2.4842E-03, dominant (m, n)   3   2, share 0.924, resonant rho 0.7974
+  (m, n), share   3   2  0.9238
+  (m, n), share   4   2  0.0598
+family: sound term S = int p |div xi|^2 per unit gamma, in Lambda units  2.6588E+00
+PASS stellarator benchmarks (family)
