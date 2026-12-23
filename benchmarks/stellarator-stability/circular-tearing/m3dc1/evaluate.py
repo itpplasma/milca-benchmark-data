@@ -1,0 +1,29 @@
+"""Growth rates of the M3D-C1 runs of runs.tsv: evaluate.py [RUNS_DIR]
+
+With RUNS_DIR the energies are read from RUNS_DIR/<run>/C1ke into history/<run>.tsv. growth.tsv holds the growth
+rates of the amplitude, half the slope of ln(energy), over the last tenth of the run, from the kinetic and from the
+magnetic energy. The run is in the linear phase when both agree.
+"""
+import csv
+import re
+import sys
+from pathlib import Path
+
+import numpy as np
+
+here = Path(__file__).parent
+with open(here / "runs.tsv") as f:
+    runs = [r["run"] for r in csv.DictReader(f, delimiter="\t")]
+(here / "history").mkdir(exist_ok=True)
+for run in runs if len(sys.argv) > 1 else []:
+    # Fortran drops the E of a three-digit exponent.
+    lines = (re.sub(r"(\d)([-+]\d{3})(?=\s|$)", r"\1E\2", x).split() for x in open(Path(sys.argv[1]) / run / "C1ke"))
+    np.savetxt(here / "history" / f"{run}.tsv", [[float(x[k]) for k in (1, 2, 4)] for x in lines], fmt="%.6g",
+               delimiter="\t", header="time\tkinetic_energy\tmagnetic_energy", comments="")
+with open(here / "growth.tsv", "w") as out:
+    print("run", "t_end", "growth_rate", "growth_rate_magnetic", sep="\t", file=out)
+    for run in runs:
+        t, *energies = np.loadtxt(here / "history" / f"{run}.tsv", skiprows=1).T
+        last = t > 0.9 * t[-1]
+        print(run, f"{t[-1]:g}", *(f"{np.polyfit(t[last], np.log(e[last]), 1)[0] / 2:.4g}" for e in energies),
+              sep="\t", file=out)

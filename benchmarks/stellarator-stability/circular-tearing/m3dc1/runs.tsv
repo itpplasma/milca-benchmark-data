@@ -1,0 +1,7 @@
+run	pedge	dt
+k-g3	1e-7	10
+k-f6	1e-7	5
+k-g4	1e-7	2.5
+k-f2	1e-6	10
+k-g1	1e-6	5
+k-g2	1e-6	2.5

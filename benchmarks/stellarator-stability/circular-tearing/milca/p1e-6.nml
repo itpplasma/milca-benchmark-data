@@ -1,0 +1,10 @@
+&stability
+  equilibrium = 'wout_p6.nc'
+  mass_density = 3.344e-7
+  problem = 'resistive'
+  resistivity = 5e-5
+  growth = 4e2, viscosity = 0.154
+  rows = -1,0,8
+  cells = 48
+  pack = 40, pack_w = 0.02, pack_iota = 0.5, axis = 1
+/
