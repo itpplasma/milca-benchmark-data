@@ -1,0 +1,12 @@
+diff --git a/unstructured/init_eqdsk.f90 b/unstructured/init_eqdsk.f90
+index 5d9f7b11..3162e4e1 100644
+--- a/unstructured/init_eqdsk.f90
++++ b/unstructured/init_eqdsk.f90
+@@ -227,6 +227,7 @@ subroutine eqdsk_init()
+   else
+      psibound = sibry
+      psimin = simag
++     call gradshafranov_per
+   endif
+ 
+   call unload_eqdsk

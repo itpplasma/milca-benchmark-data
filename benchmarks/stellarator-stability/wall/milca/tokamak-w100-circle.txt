@@ -1,0 +1,8 @@
+R0  5.0321 m, B0  0.9936 T, v_A/R0 1.9745E+05 1/s
+family: chart boozer
+family: free edge, asymmetry of the vacuum matrix  1.41E-06
+family: wall currents   31, decay rates over v_A/r0  2.426E-02  1.598E-01
+family: iota axis, edge   0.8696   0.7231, harmonics  14, unknowns   4032
+family: eigenvalues below -delta with the wall made ideal    0
+growth rate 9.4413E+03 1/s, dominant (m, n)   2  -1
+  (m, n), share   2  -1  0.9711

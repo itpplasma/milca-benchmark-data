@@ -1,0 +1,9 @@
+R0  5.0321 m, B0  0.9936 T, v_A/R0 1.9745E+05 1/s
+family: chart boozer
+family: free edge, asymmetry of the vacuum matrix  1.70E-07
+family: iota axis, edge   0.8696   0.7231, harmonics  14, unknowns   4032
+family: n0  2, eigenvalues below -delta    1
+family: lowest Lambda -1.3734E-01, dominant (m, n)   2  -1, share 0.986, resonant rho-1.0000
+growth rate 7.3176E+04 1/s, dominant (m, n)   2  -1
+  (m, n), share   2  -1  0.9861
+family: sound term S = int p |div xi|^2 per unit gamma, in Lambda units  7.2555E-02

@@ -1,31 +1,33 @@
 # Growth rates of stellarator modes: MILCA, M3D-C1, JOREK and published values
 
-Linear growth rates of three stellarators. The equilibria are rebuilt from public
+Linear growth rates of four stellarators. The equilibria are rebuilt from public
 boundaries with VMEC++, by the scripts of the
 [MILCA benchmark directory](https://github.com/itpplasma/milca/tree/main/benchmarks/stellarator-stability).
 Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/main/docs/stability-benchmarks.md).
 
 | Case | Mode | Codes run here | Compared with |
 |---|---|---|---|
-| W7-A | tearing (2, -1), ballooning n = 10 | MILCA, JOREK (tearing) | CASTOR3D, NIMSTELL and JOREK of Patil et al. |
+| W7-A | tearing (2, -1), also with viscosity, ballooning n = 10 | MILCA, JOREK (tearing) | CASTOR3D, NIMSTELL and JOREK of Patil et al. |
+| rotating ellipse | tearing (2, -1), ideal wall and free edge, also with viscosity | MILCA, JOREK (viscosity) | CASTOR3D and JOREK of Kocbay |
 | quasi-helical (QH) | interchange (4, 4) | MILCA | CASTOR3D of Patil et al. |
 | precise QA, 1 % beta | resistive pressure-driven modes, n even | MILCA, M3D-C1 | each other |
 
 | File | Content |
 |---|---|
-| `milca.tsv` | MILCA runs: equilibrium script with arguments, unit of the growth rate, settings of `test_stellarator_benchmarks family` |
+| `milca.tsv` | MILCA runs: equilibrium script with arguments, unit of the growth rate, settings of `test_stellarator_benchmarks family`, or the input file of `mhd_stability` |
 | `milca/` | program output of each run |
 | `growth.tsv` | growth rates of these runs, written by `collect.py` |
 | `m3dc1/` | M3D-C1 runs of the QA: `runs.tsv`, energies over time in `history/`, growth rate of the energy in `growth.tsv` and of each toroidal harmonic in `harmonics.tsv`, scripts |
-| `jorek/` | JOREK runs of the W7-A tearing mode: `runs.tsv`, `history/`, `growth.tsv`, script |
+| `jorek/` | JOREK runs of the tearing modes of W7-A and the ellipse: `runs.tsv`, `history/`, `growth.tsv`, input of the last step, script |
 | `published.tsv` | values read from figures of Patil et al., with figure number |
+| `published_ellipse.tsv` | growth rates of Kocbay, Table 4.3 |
 
-Growth rates are those of the amplitude, in 1/s for W7-A and QH. The QA uses the
+Growth rates are those of the amplitude, in 1/s for W7-A, the ellipse and QH. The QA uses the
 units of M3D-C1: 1 T, 1 m and unit density, so that velocities are in v_A at 1 T.
 Resistivity and kinematic viscosity are in the same units there. Modes are
 exp(i(m theta + n zeta)) with n over the full torus. (m, n) and
 (-m, -n) are the same mode, and `published.tsv` gives m and n without sign. `drift` is the
-growth rate over the last 10 time units (JOREK: the 100 before `t_end`) minus that over the 10 (100) before.
+growth rate over the last 10 time units (JOREK: the `window` before `t_end`) minus that over the same time before.
 
 ## M3D-C1
 
@@ -55,17 +57,23 @@ the initial state, relaxation with five periods, then the full torus with
 
 - The equilibrium is `W7A_NS=199 w7a_vmecpp.py 1 0.01` instead of VMEC2000.
 - MUMPS replaces STRUMPACK (`use_mumps`, `use_mumps_eq`, `use_mumps_prj`).
-- `eta`, `tstep` and the toroidal planes follow `runs.tsv`. `eta = 1.d-6` in JOREK units
+- `eta`, `visco`, `tstep` and the toroidal planes follow `runs.tsv`. `eta = 1.d-6` in JOREK units
   is 1.938e-6 Ohm m.
+- `visco` is the kinematic viscosity over the squared field on the axis, computed by `milca_jorek from-milca`.
+
+The ellipse has `n_tor = 7`, two field periods and the inputs written by `milca_jorek from-milca`.
+`in_full.w7a` (run v01) and `in_full.ellipse` (run n41) are inputs of the last step.
 
 The time unit is sqrt(mu_0 rho_0) = 6.4829e-7 s. `evaluate.py RUNS_DIR` writes the
 histories of n = 1 and the growth rates. `t_end` in `runs.tsv` is the end of the time window.
-The run e7 still drifts slowly at its end.
+The run e7 still drifts slowly at its end. The runs n41 and n81 end their linear phase at 19000.
 
 ## Sources
 
 - S. Patil et al., Phys. Plasmas 33, 113901 (2026),
   [doi:10.1063/5.0351043](https://doi.org/10.1063/5.0351043).
+- Ellipse: S. Kocbay, No-Wall Boundary Condition for Stellarators, report IPP 2026-23 (2026),
+  [PDF](https://pure.mpg.de/rest/items/item_3738087_2/component/file_3738088/content).
 - W7-A boundary and profiles: VMEC input in the JOREK tutorial above.
 - QH boundary: M. Landreman, S. Buller and M. Drevlak,
   [doi:10.5281/zenodo.6810762](https://doi.org/10.5281/zenodo.6810762), CC BY 4.0.

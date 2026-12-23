@@ -1,0 +1,10 @@
+family: chart boozer
+family: cells packed at s 0.72906
+family: iota axis, edge   0.9042   0.3857, harmonics  52, unknowns  44772
+family: Gamma  1.27641E-03 -8.48372E-10, residual 9.0E-06, dominant (m, n)  -2   1, share 0.471, resonant rho 0.8538
+  (m, n), share   2  -1  0.4708
+  (m, n), share  -2   1  0.4708
+family: Gamma  1.17807E-03  1.38909E-08, residual 1.1E-06, dominant (m, n)   2  -1, share 0.450, resonant rho 0.8538
+  (m, n), share   2  -1  0.4497
+  (m, n), share  -2   1  0.4496
+PASS stellarator benchmarks (family)

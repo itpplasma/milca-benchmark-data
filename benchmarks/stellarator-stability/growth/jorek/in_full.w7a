@@ -1,0 +1,60 @@
+&in1
+ use_mumps = .t.
+ use_mumps_eq = .t.
+ use_mumps_prj = .t.
+ use_strumpack = .f.
+ use_strumpack_eq = .f.
+ use_strumpack_prj = .f.
+ restart = .t.
+ regrid  = .f.
+ refinement=.false.
+ tstep   = 25.
+ nstep   = 240
+ nout = 1
+
+ freeboundary = .f.
+ keep_current_prof = .t.
+ init_current_prof = .f.
+ fix_axis_nodes = .t.
+ bc_natural_open = .f.
+ eta_T_dependent = .f.
+ visco_T_dependent = .f.
+ zkpar_T_dependent = .f.
+
+ F0    = 4.720778214636723
+
+ rho_0 = 1.0
+ rho_1 = 1.0
+ rho_coef(1)  =  0.0
+ rho_coef(2)  =  0.0
+ rho_coef(3)  =  0.0
+ rho_coef(4)  =  1.d0
+ rho_coef(5)  =  5.d0
+ T_0 = 1.256637061435917E-006
+
+ n_flux   = 41
+ n_tht    = 48
+
+ eta   = 1.d-6
+ visco = 1.1544d-8
+
+ eta_num = 0.d-19
+ visco_num = 1.d-15
+
+ D_par  = 0.d0
+ D_perp = 0.d-7
+
+ ZK_par  = 0.d0
+ ZK_perp = 0.d-7
+
+ domm_file = "dc_W7A_unst_1Pa"
+
+ heatsource     = 0.d0
+ particlesource = 0.d0
+
+ iter_precon = 22
+ gmres_m = 1000
+ gmres_4 = 1.d0
+ gmres_max_iter = 400
+ gmres_tol = 1.d-8
+/

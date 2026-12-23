@@ -1,0 +1,40 @@
+family: chart boozer
+family: iota axis, edge   0.4135   0.4255, harmonics 253, unknowns 128777
+family: Gamma  3.02881E-02  3.15812E-15, residual 3.0E-10, dominant (m, n)  13  -6, share 0.096, resonant rho-1.0000
+  (m, n), share   9  -4  0.0671
+  (m, n), share  10  -4  0.0876
+  (m, n), share  11  -4  0.0779
+  (m, n), share  12  -6  0.0739
+  (m, n), share  13  -6  0.0960
+  (m, n), share  14  -6  0.0847
+  (m, n), share  15  -6  0.0530
+family: Gamma  2.70023E-02  8.22469E-15, residual 2.4E-10, dominant (m, n)   9  -4, share 0.114, resonant rho-1.0000
+  (m, n), share   8  -4  0.0768
+  (m, n), share   9  -4  0.1139
+  (m, n), share  10  -4  0.1000
+  (m, n), share  11  -4  0.0561
+family: Gamma  2.41478E-02  9.30365E-15, residual 2.8E-10, dominant (m, n)   9  -4, share 0.116, resonant rho-1.0000
+  (m, n), share   5  -2  0.0550
+  (m, n), share   6  -2  0.0705
+  (m, n), share   8  -4  0.1055
+  (m, n), share   9  -4  0.1156
+  (m, n), share  10  -4  0.0703
+family: Gamma  2.15602E-02  8.52224E-15, residual 1.8E-10, dominant (m, n)   5  -2, share 0.107, resonant rho-1.0000
+  (m, n), share   4  -2  0.0510
+  (m, n), share   5  -2  0.1070
+  (m, n), share   6  -2  0.1012
+  (m, n), share   7  -4  0.0617
+  (m, n), share   8  -4  0.1039
+  (m, n), share   9  -4  0.0815
+family: Gamma  1.90577E-02  3.89272E-14, residual 1.6E-07, dominant (m, n)   5  -2, share 0.215, resonant rho-1.0000
+  (m, n), share   4  -2  0.1391
+  (m, n), share   5  -2  0.2154
+  (m, n), share   6  -2  0.1398
+  (m, n), share   7  -4  0.0558
+  (m, n), share   8  -4  0.0606
+family: Gamma  1.70348E-02  4.28768E-13, residual 8.2E-06, dominant (m, n)   5  -2, share 0.295, resonant rho-1.0000
+  (m, n), share   3  -2  0.0601
+  (m, n), share   4  -2  0.2481
+  (m, n), share   5  -2  0.2947
+  (m, n), share   6  -2  0.1357
+PASS stellarator benchmarks (family)

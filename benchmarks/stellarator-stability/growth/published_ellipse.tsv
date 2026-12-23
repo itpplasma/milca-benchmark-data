@@ -1,0 +1,7 @@
+resistivity_Ohm_m	edge	CASTOR3D_1_s	JOREK_1_s
+5e-5	ideal wall	645	667
+5e-6	ideal wall	376	430
+5e-7	ideal wall	117	269
+5e-5	free	1696	1754
+5e-6	free	656	768
+5e-7	free	191.5	407

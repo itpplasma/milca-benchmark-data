@@ -1,0 +1,4 @@
+R0  5.0321 m, B0  0.9936 T, v_A/R0 1.9745E+05 1/s
+family: chart boozer
+family: iota axis, edge   0.8696   0.7231, harmonics  14, unknowns   4018
+stable: no eigenvalue below -delta
