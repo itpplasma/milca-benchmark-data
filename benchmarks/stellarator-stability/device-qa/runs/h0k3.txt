@@ -1,0 +1,16 @@
+R0 10.6776 m, B0  5.9540 T, v_A/R0 7.7216E+05 1/s
+DBG 0.10   4.418E-02   5.750E-03
+DBG 0.30   1.373E-02   1.021E-02
+DBG 0.50   1.340E-02   1.446E-02
+DBG 0.70   1.651E-02   1.813E-02
+DBG 0.90   4.239E-02   1.272E-02
+force balance error relative to the pressure gradient  4.4E-02
+family: chart boozer
+family: free edge, asymmetry of the vacuum matrix  1.24E-03
+family: iota axis, edge   0.4201   0.5830, harmonics 109, unknowns  23544
+family: n0  0, eigenvalues below -delta   12
+family: lowest Lambda -7.1945E-03, dominant (m, n)   7  -4, share 0.468, resonant rho 0.7220
+growth rate 6.5495E+04 1/s, dominant (m, n)   7  -4
+  (m, n), share   7  -4  0.4677
+  (m, n), share  -7   4  0.4677
+family: sound term S = int p |div xi|^2 per unit gamma, in Lambda units  7.3551E-01

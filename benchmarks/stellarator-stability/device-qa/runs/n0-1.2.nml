@@ -1,0 +1,3 @@
+&stability
+ equilibrium = 'wout_8_8_16.nc', mass_density = 4.15e-7, free = T, nvt = 64, nvz = 48, delta = 1e-6, wall = 1.2, cells = 48, n0 = 0
+/

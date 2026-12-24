@@ -1,0 +1,28 @@
+R0 10.6776 m, B0  5.9540 T, v_A/R0 7.7216E+05 1/s
+DBG 0.10   4.418E-02   5.750E-03
+DBG 0.30   1.373E-02   1.021E-02
+DBG 0.50   1.340E-02   1.446E-02
+DBG 0.70   1.651E-02   1.813E-02
+DBG 0.90   4.239E-02   1.272E-02
+force balance error relative to the pressure gradient  4.4E-02
+ballooning: B0, r0  5.95401378E+00  1.06775953E+01
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.1000 -5.65051428E-04 -6.41583662E-04  3.87E-08   2.3562   1.5708
+s 0.1000: stable
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.2000  5.73730494E-04  4.88339588E-04  9.42E-08   5.4978   2.3562
+s 0.2000: unstable, growth rate 1.8495E+04 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.3000  1.20177586E-03  1.11725963E-03  1.05E-07   5.4978   2.3562
+s 0.3000: unstable, growth rate 2.6768E+04 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.4000  3.23070445E-04  2.56157877E-04  9.23E-08   1.1781   2.3562
+s 0.4000: unstable, growth rate 1.3879E+04 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.5000  5.87996837E-04  5.34348538E-04  4.14E-07   2.3562   2.7489
+s 0.5000: unstable, growth rate 1.8724E+04 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.6000  2.80643705E-03  2.82438956E-03  8.13E-07   0.0000   0.0000
+s 0.6000: unstable, growth rate 4.0906E+04 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.7000  6.49703274E-03  6.54795802E-03  1.52E-06   0.0000   0.0000
+s 0.7000: unstable, growth rate 6.2239E+04 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.8000  2.06474492E-02  2.08484678E-02  2.29E-07   1.5708   2.7489
+s 0.8000: unstable, growth rate 1.1095E+05 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.9000  1.95772572E-02  1.95101848E-02  6.67E-07   5.4978   1.1781
+s 0.9000: unstable, growth rate 1.0804E+05 1/s
+ballooning: s, gamma^2, balance, error, alpha, zeta0 0.9500 -6.97855354E-04 -7.01148922E-04  9.54E-08   5.4978   0.7854
+s 0.9500: stable

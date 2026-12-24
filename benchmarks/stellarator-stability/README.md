@@ -28,6 +28,7 @@ Inputs and commands:
 Growth rates of ideal and resistive modes against M3D-C1, JOREK and published codes are in
 [growth/](growth/README.md). The vacuum matrix and ideal limits against DCON and GPEC.jl are in [gpec/](gpec/README.md), a
 tearing mode of a circular torus in [circular-tearing/](circular-tearing/README.md).
+The stability report for the precise-QA coils at major radius 10.7 m is in [device-qa/](device-qa/README.md).
 Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/main/docs/stability-benchmarks.md).
 
 ## Sources
