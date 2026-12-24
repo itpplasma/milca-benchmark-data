@@ -1,0 +1,10 @@
+R0  1.0000 m, B0  1.0750 T, v_A/R0 1.6593E+06 1/s
+force balance error relative to the pressure gradient  5.8E-03
+family: chart boozer
+family: free edge, asymmetry of the vacuum matrix  8.21E-03
+family: iota axis, edge   0.4135   0.4255, harmonics 410, unknowns  88560
+family: eigenvalues below target    0
+family: Lambda -1.6963E-02, dominant (m, n)  12  -5, share 0.826
+growth rate 2.1612E+05 1/s, dominant (m, n)  12  -5
+family: Lambda -1.6961E-02, dominant (m, n) -12   5, share 0.827
+growth rate 2.1610E+05 1/s, dominant (m, n) -12   5

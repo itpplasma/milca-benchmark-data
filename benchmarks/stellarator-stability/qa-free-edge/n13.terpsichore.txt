@@ -1,0 +1,4 @@
+ NUMBER OF NEGATIVE EIGENVALUES =                   0
+ NUMBER OF NEGATIVE X - PIVOTS  =                   0
+ NUMBER OF NEGATIVE Y - PIVOTS  =                   0
+  WP = -3.95343E-06   WK =  2.02035E-04  EIGENVALUE FROM WP / WK =  -1.95680577E-02

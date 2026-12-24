@@ -22,6 +22,9 @@ torus.
   here hold them there.
 - QA at 1 % beta: Lambda is not converged in the range of n. n = -8 is nine times
   as unstable as n = -2.
+- `qa-free-edge/nN.*`: precise QA at 1 % beta with a free edge and an ideal wall at twice the edge, n odd, |n| <= N, 301
+  surfaces. Decks and output of both codes. `Lambda` of MILCA is with R_0 = 1 m and B_0 = 1.075 T, the eigenvalue of
+  TERPSICHORE times 0.8653. The gap closes with the mode table, in which TERPSICHORE expands its vacuum potential.
 - `milca/q3-2-*` to `q3-4-*` are the QA at 2 to 4 % beta, where neither code has
   a converged lowest eigenvalue.
 

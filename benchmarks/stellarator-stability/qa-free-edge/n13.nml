@@ -1,0 +1,8 @@
+&stability
+  equilibrium = 'wout_qa_1.nc'
+  mass_density = 3.34e-7
+  gam = 0, target = -2.2e-2, nmodes = 2, r0 = 1
+  free = T, wall = 2, nvt = 80, nvz = 48, cells = 10
+  rows = -1,0,24, 1,1,24, -3,0,24, 3,1,24, -5,0,24, 5,1,24, -7,0,24, 7,1,24, -9,0,24, 9,1,24, -11,0,24, 11,1,24, -13,0,24, 13,1,24
+  bm = 36, bk = 16
+/
