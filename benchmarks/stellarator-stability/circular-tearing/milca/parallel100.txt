@@ -1,0 +1,8 @@
+R0 10.0183 m, B0  0.6488 T, v_A/R0 9.9897E+04 1/s
+family: chart boozer
+family: cells packed at s 0.72906
+family: iota axis, edge   0.9042   0.3857, harmonics  26, unknowns  19890
+family: Gamma  5.57924E-03 -5.67196E-09, residual 1.8E-07, dominant (m, n)  -2   1, share 0.767, resonant rho 0.8538
+growth rate 5.5735E+02 1/s, dominant (m, n)  -2   1
+  (m, n), share   2  -1  0.2332
+  (m, n), share  -2   1  0.7668

@@ -1,0 +1,7 @@
+R0  5.0321 m, B0  0.9936 T, v_A/R0 1.9745E+05 1/s
+force balance error relative to the pressure gradient  3.5E-03
+family: chart boozer
+family: open part of the wall 0.083
+family: free edge, asymmetry of the vacuum matrix  2.65E-05
+family: iota axis, edge   0.8696   0.7231, harmonics  14, unknowns   4032
+stable: no eigenvalue below -delta

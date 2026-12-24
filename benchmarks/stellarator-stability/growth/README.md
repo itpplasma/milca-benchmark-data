@@ -18,6 +18,7 @@ Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/ma
 | `milca/` | program output of each run |
 | `growth.tsv` | growth rates of these runs, written by `collect.py` |
 | `m3dc1/` | M3D-C1 runs of the QA: `runs.tsv`, energies over time in `history/`, growth rate of the energy in `growth.tsv` and of each toroidal harmonic in `harmonics.tsv`, scripts |
+| `m3dc1-ellipse/` | M3D-C1 runs of the ellipse at 5e-5 Ohm m and 0.154 m^2/s: time step, energies over time, growth rates of the amplitude, complete input of `dt5`. `e399.nc` is the VMEC++ equilibrium with 399 surfaces |
 | `jorek/` | JOREK runs of the tearing modes of W7-A and the ellipse: `runs.tsv`, `history/`, `growth.tsv`, input of the last step, script |
 | `published.tsv` | values read from figures of Patil et al., with figure number |
 | `published_ellipse.tsv` | growth rates of Kocbay, Table 4.3 |

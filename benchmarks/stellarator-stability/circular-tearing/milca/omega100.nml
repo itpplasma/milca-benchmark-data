@@ -1,0 +1,9 @@
+&stability
+  equilibrium = 'circ.nc'
+  mass_density = 3.34449e-07
+  problem = 'resistive'
+  resistivity = 5e-05, viscosity = 0.154, growth = 575, nmodes = 1
+  cells = 48, core = 0.003, axis = 1, pack = 60, pack_w = 0.02, pack_iota = 0.5
+  rows = -1,-4,8
+rotation = 100, frequency = 100
+/

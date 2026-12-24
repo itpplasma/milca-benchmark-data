@@ -7,6 +7,7 @@ Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/ma
 | File | Content |
 |---|---|
 | `milca/` | tokamak: input file of `mhd_stability` and program output of each run |
+| `openings/` | tokamak with openings in the wall and with shorted coils: input file and output of `mhd_stability`, `coils.py` writes the coil files |
 | `m3dc1/runs.tsv` | M3D-C1 runs: wall thickness in m, mesh refinement and changed input values |
 | `m3dc1/history/` | kinetic and magnetic energy over time |
 | `m3dc1/growth.tsv` | growth rates of the amplitude, written by `evaluate.py` |

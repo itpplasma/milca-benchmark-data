@@ -1,0 +1,9 @@
+R0  5.0321 m, B0  0.9936 T, v_A/R0 1.9745E+05 1/s
+force balance error relative to the pressure gradient  3.5E-03
+family: chart boozer
+family: free edge, asymmetry of the vacuum matrix  1.50E-06
+family: wall currents   27, decay rates over v_A/r0  1.482E-03  1.012E-02
+family: iota axis, edge   0.8696   0.7231, harmonics  14, unknowns   4032
+family: eigenvalues below -delta with the wall made ideal    0
+growth rate 6.3308E+02 1/s, dominant (m, n)   2  -1
+  (m, n), share   2  -1  0.9496
