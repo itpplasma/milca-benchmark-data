@@ -1,11 +1,16 @@
-run	pedge	dt	omega_rad_s	density_advance
-k-g3	1e-7	10	0	1
-k-f6	1e-7	5	0	1
-k-g4	1e-7	2.5	0	1
-k-f2	1e-6	10	0	1
-k-g1	1e-6	5	0	1
-k-g2	1e-6	2.5	0	1
-k-r0	1e-7	5	0	0
-k-r200	1e-7	5	200	0
-k-r200b	1e-7	2.5	200	0
-k-r300	1e-7	5	300	0
+run	geometry	pedge	viscosity	dt	omega_rad_s	density_advance
+k-b-bz010	torus	1e-7	9.983e-8	10	0	1
+k-b-bz0	torus	1e-7	9.983e-8	5	0	1
+k-b-bz025	torus	1e-7	9.983e-8	2.5	0	1
+k-b-bz0125	torus	1e-7	9.983e-8	1.25	0	1
+k-b-m64	torus	1e-7	9.983e-8	5	0	1
+k-b-p6-10	torus	1e-6	9.983e-8	10	0	1
+k-b-p6-5	torus	1e-6	9.983e-8	5	0	1
+k-b-p6-25	torus	1e-6	9.983e-8	2.5	0	1
+k-q0	torus	1e-7	9.7236502e-8	5	0	0
+k-q200	torus	1e-7	9.7236502e-8	5	200	0
+k-q200b	torus	1e-7	9.7236502e-8	2.5	200	0
+k-q300	torus	1e-7	9.7236502e-8	5	300	0
+k-z-dt10	cylinder	1e-7	9.7236502e-8	10	0	1
+k-z-dt5	cylinder	1e-7	9.7236502e-8	5	0	1
+k-z-dt25	cylinder	1e-7	9.7236502e-8	2.5	0	1

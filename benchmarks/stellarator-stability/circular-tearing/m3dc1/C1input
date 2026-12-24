@@ -30,8 +30,8 @@
   etar = 2.5792783E-05
   eta0 = 0.
   ivisfunc = 0
-  amu = 9.7236502E-08
-  amuc = 9.7236502E-08
+  amu = 9.983e-8
+  amuc = 9.983e-8
   denm = 1e-8
   kappat = 1e-8
   integrator = 0
@@ -51,14 +51,17 @@
   inonormalflow = 1
   inoslip_pol = 1
   inoslip_tor = 1
-  iconst_bz = 1
+  iconst_bz = 0
   iconst_bn = 1
+  iconst_p = 1
+  iconst_t = 1
+  iconst_n = 1
   inocurrent_pol = 0
   inocurrent_tor = 0
   mesh_filename = 'part.smb'
   mesh_model = 'disc.txt'
   dt = 10.
-  ntimemax = 900
+  ntimemax = 1500
   ntimepr = 100
   iprint = 1
 /

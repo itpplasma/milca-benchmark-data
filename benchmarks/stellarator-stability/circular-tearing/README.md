@@ -10,11 +10,13 @@ kinematic viscosity 0.154 m^2/s and a uniform pressure. Evaluation:
 | `milca/pP.nml`, `.txt` | input file and output of `mhd_stability`, P the pressure in B^2/mu_0 at 1 T, rates in 1/s |
 | `milca/omegaW.nml`, `.txt` | the same torus without pressure, rotating with W rad/s |
 | `milca/parallelN.nml`, `.txt` | with a parallel viscosity of N m^2/s |
-| `m3dc1/runs.tsv` | edge pressure, time step and rotation of the M3D-C1 runs. `density_advance` 0: density uniform in time (`idens = 0`) |
+| `milca/rR.nml`, `.txt` | major radius R in m with `R0 = R, F0 = 0.65 R` below, no pressure, viscosity 0.1546 m^2/s |
+| `m3dc1/runs.tsv` | edge pressure, viscosity, time step and rotation of the M3D-C1 runs, a cylinder has `itor = 0`, `k-b-m64` a finer mesh. `density_advance` 0: density uniform in time (`idens = 0`) |
 | `m3dc1/history/` | kinetic and magnetic energy over time |
 | `m3dc1/growth.tsv` | growth rates of the amplitude, written by `evaluate.py` |
-| `m3dc1/C1input` | complete input of the run k-g3 |
-| `jorek/history.tsv`, `in_full` | energies of toroidal mode number 1 over time in JOREK units (time unit 6.482433e-7 s) and input of the last step |
+| `m3dc1/C1input` | complete input of the run k-b-bz010 |
+| `jorek/history.tsv`, `in_full` | energies of toroidal mode number 1 over time in JOREK units (time unit 6.482433e-7 s) and input of the last step at 10 m |
+| `jorek/growth.tsv` | major radius, grid, time step and growth rate at the end of each JOREK run. F0 = 0.65 T R0 |
 
 M3D-C1 is commit 90226c7a of [PrincetonUniversity/M3DC1](https://github.com/PrincetonUniversity/M3DC1),
 complex 2D version, in units of 1 T, 1 m and unit density: 1 1/s is 6.4825e-7. The equilibrium comes from
@@ -29,4 +31,5 @@ equilibrium: `if(igs.eq.0 .and. alpha0.ne.0.) vz_field(0) = alpha0` before `call
 `alpha0 = 1.2966e-4` at 200 rad/s and `1.9449e-4` at 300 rad/s.
 
 JOREK is commit df1865c9 of [iterorganization/JOREK](https://github.com/iterorganization/JOREK), model 183, with the
-resistivity and viscosity above. Its amplitude grows at 542 1/s at the end of the run.
+resistivity above and 0.1546 m^2/s.
+The M3D-C1 runs leave the toroidal field free at the wall (`iconst_bz = 0`). Held there it lowers the rates by 3 to 4 %.
