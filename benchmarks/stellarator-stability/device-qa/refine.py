@@ -33,7 +33,7 @@ axis = [(int(n/nfp), a, b) for m, n, a, b in zip(xm, xn, r[0], z[0]) if m == 0]
 R, Z = {n: a for n, a, b in axis}, {n: b for n, a, b in axis}
 out.append("  raxis_cc = %s, zaxis_cs = %s," % (
     ", ".join("%.6g" % R.get(n, 0) for n in range(4)), ", ".join("%.6g" % -Z.get(n, 0) for n in range(4))))
-out.append("  discretisation = 'spline_fourier', map_mpol = 8, map_ntor = 8, radial_elements = 16, max_iterations = 400,")
+out.append("  map_mpol = 8, map_ntor = 8, radial_elements = 16, max_iterations = 400,")
 out.append("  wout_file = 'wout_8_8_16.nc'")
 out.append("/")
 open(sys.argv[2], "w").write("\n".join(out) + "\n")
