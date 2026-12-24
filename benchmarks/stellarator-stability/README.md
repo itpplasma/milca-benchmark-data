@@ -15,6 +15,8 @@ torus.
 
 - The comparison uses the rows with 301 surfaces. Rows with 99 show the effect of
   the equilibrium grid.
+- `terpsichore/lhd_surfaces.tsv`: both codes on 151, 301 and 601 surfaces with the decks M-*, written by `milca_terpsichore`.
+  Compare the values extrapolated in the surfaces, of second order.
 - W7-X: compare MILCA at `core_s` = 0.001 with TERPSICHORE at 601 surfaces.
 - TERPSICHORE drops the harmonics (0, n) with n < 0 unless they stand in the row -n of its mode table. The decks
   here hold them there.
