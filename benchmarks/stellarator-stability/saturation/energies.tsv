@@ -1,6 +1,6 @@
 run	-2 ms	0 ms	2 ms	4 ms	6 ms	8 ms	10 ms	12 ms	14 ms	16 ms	18 ms	20 ms	22 ms	24 ms	26 ms	28 ms	30 ms	32 ms	34 ms	36 ms	38 ms	40 ms	42 ms	44 ms
 MILCA r12p3	0.0124	0.1007	0.5183	0.7389	0.4629	0.3399	0.3604	0.4221	0.4424	0.4239	0.4086	0.4091	0.4155	0.4181	0.4166	0.4150	0.4148	0.4154	0.4158	0.4157	0.4155	0.4154	0.4155	0.4155
-MILCA r12p3_viscosity_B2	0.0123	0.1008	0.5183	0.7337	0.4558	0.3327	0.3531	0.4159	0.4374	0.4185	0.4024	0.4027	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan
+MILCA r12p3_viscosity_B2	0.0123	0.1008	0.5183	0.7337	0.4558	0.3327	0.3531	0.4159	0.4374	0.4185	0.4024	0.4027	0.4094	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan
 MILCA r16p3	0.0124	0.1007	0.5182	0.7371	0.4596	0.3370	0.3590	0.4221	0.4420	0.4225	0.4069	0.4079	0.4146	0.4171	0.4155	0.4137	0.4137	0.4143	0.4147	nan	nan	nan	nan	nan
 MILCA r8p2t1e-2	0.0127	0.1004	0.5197	0.7979	0.5645	0.4510	0.4608	0.4983	0.5101	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan
 MILCA r8p2t5e-4	0.0127	0.1003	0.5199	0.7974	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan
