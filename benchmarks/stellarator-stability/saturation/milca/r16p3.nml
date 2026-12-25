@@ -1,0 +1,4 @@
+&evolution
+  equilibrium = 'wout_circle.nc', mass_density = 3.344e-7, resistivity = 5e-5, viscosity = 0.1546, growth = 530, duration = 40e-3
+  q = 2, rings = 16, degree = 3, modes = 3, outputs = 160
+/
