@@ -9,6 +9,8 @@ Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/ma
 | `milca/` | tokamak: input file of `mhd_stability` and program output of each run |
 | `openings/` | tokamak with openings in the wall and with shorted coils: input file and output of `mhd_stability`, `coils.py` writes the coil files |
 | `m3dc1/runs.tsv` | M3D-C1 runs: wall thickness in m, mesh refinement and changed input values |
+| `m3dc1/runs_free_field.tsv` | the same with the toroidal field free at the outer boundary (`iconst_bz = 0`), all other runs hold it. `mesh` is the refinement or a file of `mesh/` |
+| `m3dc1/mesh/` | meshes of the cylinder with cells of 1.25 to 5 mm at the faces of the wall |
 | `m3dc1/history/` | kinetic and magnetic energy over time |
 | `m3dc1/growth.tsv` | growth rates of the amplitude, written by `evaluate.py` |
 | `m3dc1/C1input.*` | complete inputs of the runs rf-a (cylinder) and n3-z1 (tokamak) |
@@ -27,5 +29,9 @@ writes the VMEC++ equilibrium for MILCA and the geqdsk file for M3D-C1.
 `denoff` and `dendelt` are the position and half width of the density step, in units of the normalized flux.
 Runs with `eta_wall` = 1 have no effective wall. The run n3-e1 reads a geqdsk file of 1025 points, all others 513.
 The runs n3-j* have `iohmic_heating = 0` and `irad_heating = 0`.
+
+The runs with a free toroidal field are the ones of the comparison. A held one adds a force at the boundary that an ideal
+wall does not have. In the runs rw-b-dt and rw-c-e3t10 the kinetic energy holds a part that does not grow with the mode.
+The magnetic energy gives the rate there.
 
 The magnetic energy of the run n3-z3 grows faster than its kinetic energy. It gives no growth rate.

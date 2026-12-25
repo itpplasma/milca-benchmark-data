@@ -1,4 +1,4 @@
-"""Growth rates of the M3D-C1 runs of runs.tsv: evaluate.py [RUNS_DIR]
+"""Growth rates of the M3D-C1 runs of runs.tsv and runs_free_field.tsv: evaluate.py [RUNS_DIR]
 
 With RUNS_DIR the energies are read from RUNS_DIR/<run>/C1ke into history/<run>.tsv. growth.tsv holds the growth
 rates of the amplitude, half the slope of ln(energy), over the last tenth of the run, from the kinetic and from the
@@ -12,10 +12,14 @@ from pathlib import Path
 import numpy as np
 
 here = Path(__file__).parent
-with open(here / "runs.tsv") as f:
-    runs = [r["run"] for r in csv.DictReader(f, delimiter="\t")]
+runs = []
+for name in ("runs.tsv", "runs_free_field.tsv"):
+    with open(here / name) as f:
+        runs += [r["run"] for r in csv.DictReader(f, delimiter="\t")]
 (here / "history").mkdir(exist_ok=True)
 for run in runs if len(sys.argv) > 1 else []:
+    if not (Path(sys.argv[1]) / run / "C1ke").exists():
+        continue
     # Fortran drops the E of a three-digit exponent.
     lines = (re.sub(r"(\d)([-+]\d{3})(?=\s|$)", r"\1E\2", x).split() for x in open(Path(sys.argv[1]) / run / "C1ke"))
     # Columns 7 and 8 are the poloidal and toroidal magnetic energy, 4 to 6 the parts of the kinetic energy.
