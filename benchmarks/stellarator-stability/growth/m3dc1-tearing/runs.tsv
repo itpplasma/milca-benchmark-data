@@ -1,0 +1,7 @@
+run	dt	planes	start
+ell-bz0-dt5	5	16	4000
+ell-bz0-dt25	2.5	16	4000
+ell-bz0-dt125	1.25	16	7500
+w7a-bz0-dt1	1	40	200
+w7a-bz0-dt05	0.5	40	225
+w7a-bz0-dt025	0.25	40	475

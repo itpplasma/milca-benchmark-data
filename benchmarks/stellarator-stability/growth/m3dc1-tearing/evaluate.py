@@ -17,9 +17,9 @@ with open(here / "runs.tsv") as f:
 (here / "history").mkdir(exist_ok=True)
 for run in runs if len(sys.argv) > 1 else []:
     # Fortran drops the E of a three-digit exponent.
-    lines = (re.sub(r"(\d)([-+]\d{3})(?=\s|$)", r"\1E\2", x).split() for x in open(Path(sys.argv[1]) / run / "C1ke"))
+    lines = [re.sub(r"(\d)([-+]\d{3})(?=\s|$)", r"\1E\2", x).split() for x in open(Path(sys.argv[1]) / run / "C1ke")]
     # Columns 7 and 8 are the poloidal and toroidal magnetic energy, 4 to 6 the parts of the kinetic energy.
-    energies = [[float(x[1]), float(x[2]), float(x[7]) + float(x[8])] for x in lines]
+    energies = [[float(x[1]), float(x[2]), float(x[7]) + float(x[8])] for x in lines if len(x) == 11]
     np.savetxt(here / "history" / f"{run}.tsv", energies, fmt="%.6g",
                delimiter="\t", header="time\tkinetic_energy\tmagnetic_energy", comments="")
 with open(here / "growth.tsv", "w") as out:

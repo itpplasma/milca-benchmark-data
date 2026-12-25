@@ -1,4 +1,0 @@
-run	t_end	growth_rate	growth_rate_magnetic
-dt20	14860	0.00015	0.0001477
-dt10	7740	0.0002364	0.0002374
-dt5	4490	0.00028	0.0002883

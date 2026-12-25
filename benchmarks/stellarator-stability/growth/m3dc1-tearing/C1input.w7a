@@ -1,0 +1,94 @@
+&inputnl
+  vmec_filename = 'wout_l2stel_w7a_like.nc'
+  iread_vmec = 1
+  igeometry = 1
+  nperiods = 5
+  ifull_torus = 1
+  nplanes = 40
+! Units
+  b0_norm =  1.0000000E+04
+  l0_norm =  1.0000000E+02
+  n0_norm =  2.0004185E+14
+  ion_mass =  1.0000000E+00
+  den0 =  1.0000000E+00
+! Transport
+  etar =  1.0000122E-06
+  eta0 =  0.0000000E+00
+  amu = 6.4824E-08
+  amuc = 6.4824E-08
+  gam =  1.6666667E+00
+  denm =  1.0000000E-08
+  kappat =  1.0000000E-08
+! Time: the error of the rate is of first order in dt, so repeat with dt/2
+  dt = 0.5
+  ntimemax = 2800
+  ntimepr = 100
+  integrator = 0
+  thimp = 1.
+  imp_mod = 0
+  isplitstep = 1
+  imp_bf = 1
+! Linear one-fluid MHD, wall on the edge
+  itor = 1
+  linear = 1
+  eqsubtract = 1
+  numvar = 3
+  idens = 1
+  ipres = 0
+  ipressplit = 1
+  itemp = 1
+  itwofluid = 0
+  zeff = 1.
+  inoslip_pol = 1
+  inoslip_tor = 1
+  inonormalflow = 1
+  inocurrent_pol = 0
+  inocurrent_tor = 0
+  iconst_bz = 0
+  iconst_bn = 1
+  com_bc = 0
+  ifixedb = 1
+  nonrect = 1
+! Equilibrium from VMEC and perturbation
+  itaylor = 40
+  bzero = -1.
+  rzero = 1.
+  p0 = 0.01
+  pi0 = 0.005
+  ln = .5
+  eps = 1e-6
+  pedge = 1e-7
+  idenfunc = 2
+  den_edge = 1.
+  denoff = 1.
+  p1 = -.5
+  p2 = 0
+  basicj_q0 = .6
+  ibasicj_solvep = 1
+! No ohmic heating, surface terms, hyper-resistivity or rescaling
+  iohmic_heating = 0
+  irad_heating = 0
+  isurface = 0
+  ihypeta = 0
+  max_ke = 0.
+! Numerics
+  eta_mod = 1
+  etaoff = 1.
+  deex = 1.
+  iwrite_aux_vars = 1
+  iwrite_transport_coeffs = 1
+  ivform = 1
+  jadv = 1
+  regular = 1e-8
+  int_pts_main = 12
+  int_pts_aux = 12
+  int_pts_diag = 12
+  ike_harmonics = 0
+  ibh_harmonics = 0
+! Mesh of the unit circle, centred at xzero
+  mesh_filename = 'part.smb'
+  mesh_model = 'circle.txt'
+  xzero = 1.4
+  zzero = 0.
+  irestart = 1
+/

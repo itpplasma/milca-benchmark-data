@@ -7,8 +7,8 @@ Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/ma
 
 | Case | Mode | Codes run here | Compared with |
 |---|---|---|---|
-| W7-A | tearing (2, -1), also with viscosity, ballooning n = 10 | MILCA, JOREK (tearing) | CASTOR3D, NIMSTELL and JOREK of Patil et al. |
-| rotating ellipse | tearing (2, -1), ideal wall and free edge, also with viscosity | MILCA, JOREK (viscosity) | CASTOR3D and JOREK of Kocbay |
+| W7-A | tearing (2, -1), also with viscosity, ballooning n = 10 | MILCA, JOREK and M3D-C1 (tearing) | CASTOR3D, NIMSTELL and JOREK of Patil et al. |
+| rotating ellipse | tearing (2, -1), ideal wall and free edge, also with viscosity | MILCA, JOREK and M3D-C1 (viscosity) | CASTOR3D and JOREK of Kocbay |
 | quasi-helical (QH) | interchange (4, 4) | MILCA | CASTOR3D of Patil et al. |
 | precise QA, 1 % beta | resistive pressure-driven modes, n even | MILCA, M3D-C1 | each other |
 
@@ -18,7 +18,7 @@ Evaluation: [stability-benchmarks.md](https://github.com/itpplasma/milca/blob/ma
 | `milca/` | program output of each run |
 | `growth.tsv` | growth rates of these runs, written by `collect.py` |
 | `m3dc1/` | M3D-C1 runs of the QA: `runs.tsv`, energies over time in `history/`, growth rate of the energy in `growth.tsv` and of each toroidal harmonic in `harmonics.tsv`, scripts |
-| `m3dc1-ellipse/` | M3D-C1 runs of the ellipse at 5e-5 Ohm m and 0.154 m^2/s: time step, energies over time, growth rates of the amplitude, complete input of `dt5`. `e399.nc` is the VMEC++ equilibrium with 399 surfaces |
+| `m3dc1-tearing/` | M3D-C1 runs of the tearing modes with the toroidal field free at the wall (`iconst_bz = 0`): ellipse at 5e-5 Ohm m and 0.154 m^2/s, W7-A at 1.938e-6 Ohm m and 0.1 m^2/s. `runs.tsv` gives the time step, the toroidal planes and the time of the run with a larger step that each run continues, `history/` the energies, `growth.tsv` the growth rates of the amplitude over the last tenth of the run, `C1input.*` the inputs. `e399.nc` is the VMEC++ equilibrium of the ellipse with 399 surfaces, `wout_l2stel_w7a_like.nc` that of W7-A |
 | `jorek/` | JOREK runs of the tearing modes of W7-A and the ellipse: `runs.tsv`, `history/`, `growth.tsv`, input of the last step, script |
 | `published.tsv` | values read from figures of Patil et al., with figure number |
 | `published_ellipse.tsv` | growth rates of Kocbay, Table 4.3 |

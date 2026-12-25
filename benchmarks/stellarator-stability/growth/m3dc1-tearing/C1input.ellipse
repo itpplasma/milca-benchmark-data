@@ -21,8 +21,8 @@
   kappat =  1.0000000E-08
 ! Time: the error of the rate is of first order in dt, so repeat with dt/2
   dt = 5.
-  ntimemax = 3000
-  ntimepr = 200
+  ntimemax = 1500
+  ntimepr = 100
   integrator = 0
   thimp = 1.
   imp_mod = 0
@@ -44,7 +44,7 @@
   inonormalflow = 1
   inocurrent_pol = 0
   inocurrent_tor = 0
-  iconst_bz = 1
+  iconst_bz = 0
   iconst_bn = 1
   com_bc = 0
   ifixedb = 1
@@ -90,4 +90,5 @@
   mesh_model = 'circle.txt'
   xzero = 1.4
   zzero = 0.
+  irestart = 1
 /
