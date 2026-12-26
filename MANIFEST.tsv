@@ -28,6 +28,8 @@ benchmarks/alfven/knyazev/plot_band.py	1	script	own	MIT	-
 benchmarks/alfven/qa/input.LandremanPaul2021_QA	1	VMEC input	https://github.com/hiddenSymmetries/simsopt	MIT	-
 benchmarks/alfven/w7x/input.w7x	1	VMEC input	https://github.com/proximafusion/vmecpp	MIT	-
 benchmarks/alfven/w7x/global_compare.py	1	script	own	MIT	-
+benchmarks/equilibrium-anisotropic/	10	stellarator with anisotropic pressure in ANIMEC and MILCA	synthetic, own runs of https://github.com/PrincetonUniversity/STELLOPT/tree/85aaed808/ANIMEC and https://github.com/itpplasma/milca	CC-BY-4.0	https://github.com/itpplasma/milca
+benchmarks/equilibrium-anisotropic/animec.patch	1	changes of ANIMEC for the present LIBSTELL	https://github.com/PrincetonUniversity/STELLOPT/tree/85aaed808/ANIMEC	MIT	-
 benchmarks/equilibrium-gpu/	1	timings	own timings on synthetic arrays	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/equilibrium-gpu
 benchmarks/error-control/	16	timings and errors of analytic cases	own runs of analytic cases	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/error-control
 benchmarks/flux-map-standard/	40	VMEC++ reference surfaces of public decks	own runs of decks from https://github.com/hiddenSymmetries/simsopt and https://github.com/proximafusion/vmecpp	CC-BY-4.0	https://github.com/itpplasma/milca/tree/main/benchmarks/flux-map-standard

@@ -9,6 +9,7 @@ copyright notices:
 | [STELLGAP](https://github.com/ORNL-Fusion/Stellgap), [AE3D](https://github.com/ORNL-Fusion/AE3D) | Copyright (c) 2016 ORNL-Fusion |
 | [ALFVEX](https://github.com/uwplasma/ALFVEX) | Copyright (c) 2026 UWPlasma contributors |
 | [SIMSOPT](https://github.com/hiddenSymmetries/simsopt) | Copyright (c) 2023 Simsopt contributors |
+| [STELLOPT](https://github.com/PrincetonUniversity/STELLOPT) | Copyright (c) 2020, Princeton Plasma Physics Laboratory and STELLOPT developers |
 | [VMEC++](https://github.com/proximafusion/vmecpp) | Copyright (c) 2024-present Proxima Fusion GmbH |
 | [NEO-RT](https://github.com/itpplasma/NEO-RT) | Copyright (c) 2016 Christopher Albert, Sergei Kasilov; Technische Universitaet Graz, ITPcp |
 | [NEO-2](https://github.com/itpplasma/NEO-2) | Copyright (c) 2024 Plasma Physics at ITPcp, TU Graz |

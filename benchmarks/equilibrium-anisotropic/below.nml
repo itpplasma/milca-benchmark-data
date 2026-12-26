@@ -1,0 +1,7 @@
+&nested_input
+ nfp = 2, mpol = 1, ntor = 1, phiedge = 3,
+ rbc(0,0) = 3, rbc(0,1) = 1, zbs(0,1) = 1, rbc(1,1) = 0.1, zbs(1,1) = -0.1
+ iota = 0.447, 0.012, pressure = 20000.0, -20000.0
+ hot_pressure = 2e4, -2e4, hot_anisotropy = 3, hot_critical_field = 2.0
+ map_mpol = 13, map_ntor = 8, degree = 3, radial_elements = 20, wout_file = 'wout_milca_below.nc'
+/

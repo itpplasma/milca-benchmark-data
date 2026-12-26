@@ -1,0 +1,79 @@
+--- ANIMEC/Sources/Input_Output/readin.f
++++ ANIMEC/Sources/Input_Output/readin.f
+@@ -392,14 +392,14 @@
+       IF (nextcur .gt. 0) THEN
+          WRITE(nthreed, "(' EXTERNAL CURRENTS',/,1x,17('-'))")
+          ni = 0
+-         IF (ALLOCATED(curlabel))
++         IF (ASSOCIATED(curlabel))
+      1      ni = MAXVAL(LEN_TRIM(curlabel(1:nextcur)))
+          ni = MAX(ni+4, 14)
+          WRITE (line,  '(a,i2.2,a)') "(5a",ni,")"
+          WRITE (line2, '(a,i2.2,a)') "(5(",ni-12,"x,1p,e12.4))"
+          DO i = 1,nextcur,5
+             ni = MIN(i+4, nextcur)
+-            IF (ALLOCATED(curlabel))
++            IF (ASSOCIATED(curlabel))
+      1      WRITE (nthreed, line, iostat=mj) (TRIM(curlabel(n)),n=i,ni)
+             WRITE (nthreed, line2,iostat=mj) (extcur(n), n=i,ni)
+          ENDDO
+--- ANIMEC/Sources/Input_Output/wrout.f
++++ ANIMEC/Sources/Input_Output/wrout.f
+@@ -94,7 +94,7 @@
+ !   L o c a l   P a r a m e t e r s
+ !-----------------------------------------------
+       REAL(rprec), PARAMETER :: c1p5 = 1.5_dp
+-      LOGICAL :: lnyquist = .FALSE.                               !=false, eliminate nyquist stuff
++      LOGICAL :: lnyquist_local = .FALSE.                               !=false, eliminate nyquist stuff
+ #ifdef NETCDF
+       CHARACTER(LEN=*), PARAMETER, DIMENSION(1) ::
+      1             r1dim = (/'radius'/), mn1dim = (/'mn_mode'/),
+@@ -454,7 +454,7 @@
+       CALL cdf_define(nwout, vn_wdot, wdot(1:nstore_seq),
+      1                dimname=(/'time'/))
+ 
+-      IF (lfreeb .and. nextcur.gt.0 .and. ALLOCATED(curlabel)) THEN
++      IF (lfreeb .and. nextcur.gt.0 .and. ASSOCIATED(curlabel)) THEN
+          CALL cdf_define(nwout, vn_curlab,
+      1        curlabel(1:nextcur), dimname=currl)
+       ENDIF
+@@ -585,7 +585,7 @@
+          CALL cdf_write(nwout, vn_flp, nobser)
+          CALL cdf_write(nwout, vn_nobd, nobd)
+          CALL cdf_write(nwout, vn_nbset, nbsets)
+-         IF (nextcur.gt.0 .and. ALLOCATED(curlabel))
++         IF (nextcur.gt.0 .and. ASSOCIATED(curlabel))
+      1   CALL cdf_write(nwout, vn_curlab, curlabel(1:nextcur))
+       END IF
+ 
+@@ -1145,7 +1145,7 @@
+ 
+          IF (nextcur.gt.0) THEN
+             WRITE (nwout2, *) (extcur(i),i=1,nextcur)
+-            lcurr = ALLOCATED(curlabel) .and. lfreeb
++            lcurr = ASSOCIATED(curlabel) .and. lfreeb
+             WRITE (nwout2, *) lcurr
+             IF (lcurr) WRITE (nwout2, *) (curlabel(i),i=1,nextcur)
+          ENDIF
+--- ANIMEC/Sources/NESTOR_vacuum/bextern.f
++++ ANIMEC/Sources/NESTOR_vacuum/bextern.f
+@@ -17,7 +17,7 @@
+ c
+ c  exterior Neumann problem
+ c
+-      IF (.not.ALLOCATED(bvac)) STOP 'BVAC unallocated in bextern'
++      IF (.not.ASSOCIATED(bvac)) STOP 'BVAC unallocated in bextern'
+       ALLOCATE (brad(nuv2), bphi(nuv2), bz(nuv2), stat=i)
+       IF (i .ne. 0) STOP 'allocation error in bextern'
+ 
+--- ANIMEC/Sources/Reconstruction/gettflux.f
++++ ANIMEC/Sources/Reconstruction/gettflux.f
+@@ -4,7 +4,7 @@
+ C-----------------------------------------------
+ C   L o c a l   P a r a m e t e r s
+ C-----------------------------------------------
+-      REAL(rprec) :: p01=1.e-2_dp, zero = 0.0_dp
++      REAL(rprec) :: p01=1.e-2_dp
+ C-----------------------------------------------
+ C   L o c a l   V a r i a b l e s
+ C-----------------------------------------------
